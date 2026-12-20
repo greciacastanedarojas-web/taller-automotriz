@@ -211,9 +211,10 @@ taller-automotriz-saas/
 - No se publican claves, direcciones de la base de datos ni IDs de Google Drive o Sheets.
 - Las capturas se toman con datos ficticios.
 - La aplicación real no se enlaza: tiene datos reales protegidos por inicio de sesión.
+- El proyecto se publica con autorización del dueño del taller.
 
 ## Autora
-**[Tu nombre]**. Proyecto de portafolio sobre automatización de procesos, desarrollo de software y gestión de datos para negocios reales.
+**Grecia Castañeda**. Proyecto de portafolio sobre automatización de procesos, desarrollo de software y gestión de datos para negocios reales.
 
 ---
 *Proyecto de demostración. Todos los datos de ejemplo son ficticios.*
