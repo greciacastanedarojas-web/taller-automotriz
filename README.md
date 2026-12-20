@@ -153,6 +153,16 @@ La base tiene **35 tablas** organizadas en 6 módulos ([ver modelo de datos](doc
 
 ---
 
+## Capturas de la aplicación
+
+| Dashboard | Recepción de vehículos |
+|---|---|
+| ![Dashboard](capturas/01_dashboard.png) | ![Recepción de vehículos](capturas/02_recepcion_vehiculos.png) |
+| **Cotizaciones** | **Inventario** |
+| ![Cotizaciones](capturas/04_cotizaciones.png) | ![Inventario](capturas/06_inventario.png) |
+
+Más pantallas (vehículos y órdenes de trabajo) en la carpeta [capturas](capturas/). Los nombres de clientes se reemplazaron por "Cliente demo".
+
 ## 7. CONCLUSIONES
 
 El proyecto demostró que un negocio pequeño puede tener un sistema de gestión a su medida combinando herramientas que ya conoce (hojas de Google, AppSheet) con una base de datos y una aplicación web.
@@ -201,8 +211,7 @@ taller-automotriz-saas/
 ├── bocetos/          (apuntes a mano del diseño inicial)
 ├── tableros/         (análisis ordenado: módulos, flujo y estructura de datos)
 ├── diagramas/        (diagramas en imagen + su fuente .mmd)
-├── capturas/
-│   └── README.md        (pantallas con datos ficticios)
+├── capturas/         (6 pantallas de la aplicación + README con la galería)
 └── .gitignore
 ```
 
