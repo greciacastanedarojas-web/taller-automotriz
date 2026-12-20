@@ -1,0 +1,49 @@
+erDiagram
+    REPUESTOS ||--o{ MOVIMIENTOS_INVENTARIO : mueve
+    REPUESTOS ||--o{ INVENTARIO_RESERVAS : reserva
+    REPUESTOS ||--o{ REPUESTOS_UTILIZADOS_OT : usa
+    REPUESTOS ||--o{ COMPRAS_INVENTARIO_DETALLE : compra
+    COMPRAS_INVENTARIO ||--o{ COMPRAS_INVENTARIO_DETALLE : contiene
+    COMPRAS_INVENTARIO ||--o{ MOVIMIENTOS_INVENTARIO : genera
+    INVENTARIO_RESERVAS ||--o{ MOVIMIENTOS_INVENTARIO : genera
+    ORDENES_TRABAJO ||--o{ INVENTARIO_RESERVAS : reserva
+    ORDENES_TRABAJO ||--o{ REPUESTOS_UTILIZADOS_OT : consume
+    REPUESTOS_UTILIZADOS_OT ||--o{ INVENTARIO_RESERVAS : cierra
+    REPUESTOS {
+        uuid id_repuesto_uuid PK
+        text codigo "unico"
+        int stock_actual
+        int stock_reservado
+        int stock_disponible "calculado"
+    }
+    MOVIMIENTOS_INVENTARIO {
+        uuid id_movimiento_uuid PK
+        uuid id_repuesto_uuid FK
+        uuid id_ot_uuid FK
+        uuid id_compra FK
+        uuid id_reserva FK
+        text tipo_movimiento
+    }
+    INVENTARIO_RESERVAS {
+        uuid id_reserva PK
+        uuid id_ot_uuid FK
+        uuid id_repuesto_uuid FK
+        text estado
+    }
+    COMPRAS_INVENTARIO {
+        uuid id_compra PK
+        text numero_compra "unico"
+    }
+    COMPRAS_INVENTARIO_DETALLE {
+        uuid id_detalle_compra PK
+        uuid id_compra FK
+        uuid id_repuesto_uuid FK
+    }
+    REPUESTOS_UTILIZADOS_OT {
+        uuid id_repuesto_utilizado_uuid PK
+        uuid id_ot_uuid FK
+        uuid id_repuesto_uuid FK
+    }
+    ORDENES_TRABAJO {
+        uuid id_ot_uuid PK
+    }

@@ -1,0 +1,9 @@
+flowchart LR
+    A[Trabajador en el celular] --> B[AppSheet]
+    B --> C[Google Sheets]
+    C --> D[Apps Script<br/>sincroniza por ID]
+    D --> E[(Supabase<br/>PostgreSQL + RLS)]
+    F[Hoja de Finanzas] --> G
+    E --> G[Aplicación web<br/>React en Vercel]
+    G --> H[Administrador]
+    G --> I[Trabajador<br/>vista limitada]

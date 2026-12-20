@@ -1,0 +1,4 @@
+id_vehiculo,id_cliente,placa,marca,modelo,anio,color,kilometraje
+1,1,DEM-001,Toyota,Yaris,2018,Blanco,85200
+2,2,DEM-002,Hyundai,Accent,2016,Gris,120450
+3,3,DEM-003,Nissan,Frontier,2020,Negro,64300

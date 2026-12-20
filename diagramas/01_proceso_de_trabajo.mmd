@@ -1,0 +1,10 @@
+flowchart TD
+    A[Entrevista con el dueño del taller] --> B[Detección de problemas]
+    B --> C[Bocetos a mano:<br/>módulos, flujo y datos]
+    C --> D[Versión 1:<br/>AppSheet + Google Sheets]
+    D --> E[Base de datos central:<br/>Supabase + sincronización]
+    E --> F[Aplicación web:<br/>SaaS de gestión]
+    F --> G[Uso real, ajustes<br/>y corrección de fallas]
+    G --> H[Seguridad:<br/>roles, claves y respaldos]
+    H --> I[Documentación]
+    G -.-> C

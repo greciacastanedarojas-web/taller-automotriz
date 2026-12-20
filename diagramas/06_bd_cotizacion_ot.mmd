@@ -1,0 +1,52 @@
+erDiagram
+    COTIZACIONES ||--o{ DETALLE_COTIZACION : contiene
+    COTIZACIONES ||--o{ ORDENES_TRABAJO : genera
+    RECEPCIONES_VEHICULO ||--o{ ORDENES_TRABAJO : origina
+    ORDENES_TRABAJO ||--o{ HALLAZGOS_OT : tiene
+    HALLAZGOS_OT ||--o{ TRABAJOS_ADICIONALES_OT : propone
+    ORDENES_TRABAJO ||--o{ TRABAJOS_ADICIONALES_OT : tiene
+    ORDENES_TRABAJO ||--o{ SERVICIOS_REALIZADOS : registra
+    DETALLE_COTIZACION ||--o{ SERVICIOS_REALIZADOS : ejecuta
+    TRABAJOS_ADICIONALES_OT ||--o{ SERVICIOS_REALIZADOS : ejecuta
+    ORDENES_TRABAJO ||--o{ OT_OBSERVACIONES : anota
+    COTIZACIONES {
+        bigint id_cotizacion PK
+        uuid id_cotizacion_uuid "unico"
+        bigint id_cliente FK
+        bigint id_vehiculo FK
+        text estado
+    }
+    DETALLE_COTIZACION {
+        bigint id_detalle PK
+        bigint id_cotizacion FK
+        text tipo_item
+    }
+    RECEPCIONES_VEHICULO {
+        uuid id_recepcion_uuid PK
+    }
+    ORDENES_TRABAJO {
+        uuid id_ot_uuid PK
+        uuid id_recepcion_uuid FK
+        uuid id_cotizacion_uuid FK
+        text numero_ot "unico"
+        text estado
+    }
+    HALLAZGOS_OT {
+        uuid id_hallazgo_uuid PK
+        uuid id_ot_uuid FK
+    }
+    TRABAJOS_ADICIONALES_OT {
+        uuid id_adicional_uuid PK
+        uuid id_ot_uuid FK
+        uuid id_hallazgo_uuid FK
+    }
+    SERVICIOS_REALIZADOS {
+        uuid id_servicio_uuid PK
+        uuid id_ot_uuid FK
+        bigint id_detalle FK
+        uuid id_adicional_uuid FK
+    }
+    OT_OBSERVACIONES {
+        uuid id_observacion_uuid PK
+        uuid id_ot_uuid FK
+    }

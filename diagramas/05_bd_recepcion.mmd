@@ -1,0 +1,36 @@
+erDiagram
+    CLIENTES ||--o{ VEHICULOS : tiene
+    CLIENTES ||--o{ RECEPCIONES_VEHICULO : registra
+    VEHICULOS ||--o{ RECEPCIONES_VEHICULO : ingresa
+    RECEPCIONES_VEHICULO ||--o{ EVIDENCIAS_RECEPCION : fotos
+    RECEPCIONES_VEHICULO ||--o{ CHECKLIST_RECEPCION : revisa
+    RECEPCIONES_VEHICULO ||--o{ DIAGNOSTICOS_VEHICULO : diagnostica
+    CLIENTES {
+        bigint id_cliente PK
+        uuid id_cliente_uuid "unico"
+        text numero_documento "unico"
+    }
+    VEHICULOS {
+        bigint id_vehiculo PK
+        bigint id_cliente FK
+        text placa "unico"
+    }
+    RECEPCIONES_VEHICULO {
+        uuid id_recepcion_uuid PK
+        bigint id_cliente FK
+        bigint id_vehiculo FK
+        text numero_recepcion "unico"
+        text estado
+    }
+    EVIDENCIAS_RECEPCION {
+        uuid id_evidencia_uuid PK
+        uuid id_recepcion_uuid FK
+    }
+    CHECKLIST_RECEPCION {
+        uuid id_checklist_uuid PK
+        uuid id_recepcion_uuid FK
+    }
+    DIAGNOSTICOS_VEHICULO {
+        uuid id_diagnostico_uuid PK
+        uuid id_recepcion_uuid FK
+    }

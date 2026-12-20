@@ -1,0 +1,38 @@
+erDiagram
+    APP_MODULOS ||--o{ APP_PERMISOS : define
+    APP_MODULOS ||--o{ APP_TABLAS_MODULO : agrupa
+    APP_ROLES ||--o{ APP_ROL_PERMISOS : tiene
+    APP_PERMISOS ||--o{ APP_ROL_PERMISOS : asigna
+    APP_ROLES ||--o{ APP_USUARIO_ROLES : asigna
+    USUARIOS_LOGIN ||--o{ APP_USUARIO_ROLES : tiene
+    APP_ROLES ||--o{ APP_ASIGNACIONES_PENDIENTES : reserva
+    APP_ROLES {
+        text codigo PK
+    }
+    APP_MODULOS {
+        text codigo PK
+    }
+    APP_PERMISOS {
+        text modulo PK
+        text accion PK
+    }
+    APP_ROL_PERMISOS {
+        text rol PK
+        text modulo PK
+        text accion PK
+    }
+    APP_USUARIO_ROLES {
+        uuid user_id PK
+        text rol PK
+    }
+    APP_ASIGNACIONES_PENDIENTES {
+        text correo PK
+        text rol FK
+    }
+    APP_TABLAS_MODULO {
+        text tabla PK
+        text modulo FK
+    }
+    USUARIOS_LOGIN {
+        uuid id PK
+    }

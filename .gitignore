@@ -1,0 +1,10 @@
+# Nunca subir
+.env
+.env.*
+*.key
+node_modules/
+dist/
+# Datos reales
+*.xlsx
+respaldos/
+copias/

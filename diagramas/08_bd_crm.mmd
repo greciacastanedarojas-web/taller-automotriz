@@ -1,0 +1,44 @@
+erDiagram
+    CLIENTES ||--o{ SEGUIMIENTOS_CLIENTE : recibe
+    VEHICULOS ||--o{ SEGUIMIENTOS_CLIENTE : sobre
+    SEGUIMIENTOS_CLIENTE ||--o{ ACTIVIDADES_CRM : incluye
+    CAMPANAS_CRM ||--o{ CLIENTES_CAMPANA_CRM : envia
+    CLIENTES ||--o{ CLIENTES_CAMPANA_CRM : participa
+    ORDENES_TRABAJO ||--o{ CLIENTES_CAMPANA_CRM : convierte
+    CLIENTES ||--o{ OPORTUNIDADES_CRM : genera
+    VEHICULOS ||--o{ OPORTUNIDADES_CRM : sobre
+    CLIENTES {
+        bigint id_cliente PK
+    }
+    VEHICULOS {
+        bigint id_vehiculo PK
+    }
+    ORDENES_TRABAJO {
+        uuid id_ot_uuid PK
+    }
+    SEGUIMIENTOS_CLIENTE {
+        uuid id_seguimiento_uuid PK
+        bigint id_cliente FK
+        bigint id_vehiculo FK
+        text estado
+    }
+    ACTIVIDADES_CRM {
+        uuid id_actividad_uuid PK
+        uuid id_seguimiento_uuid FK
+        text canal
+    }
+    CAMPANAS_CRM {
+        uuid id_campana_uuid PK
+        text tipo_campana
+    }
+    CLIENTES_CAMPANA_CRM {
+        uuid id_cliente_campana_uuid PK
+        uuid id_campana_uuid FK
+        bigint id_cliente FK
+        uuid id_ot_uuid FK
+    }
+    OPORTUNIDADES_CRM {
+        uuid id_oportunidad_uuid PK
+        bigint id_cliente FK
+        bigint id_vehiculo FK
+    }

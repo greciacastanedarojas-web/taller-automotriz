@@ -1,0 +1,9 @@
+flowchart TD
+    R[Recepción<br/>registro del ingreso + PDF] --> D[Revisión y diagnóstico<br/>hallazgos]
+    D --> C[Cotización]
+    C --> O[Orden de trabajo<br/>técnico, estado, prioridad]
+    O --> S[Servicio o venta realizada]
+    O --> P[Repuestos utilizados]
+    P --> I[Actualiza inventario]
+    S --> E[Trabajo entregado]
+    P --> E
