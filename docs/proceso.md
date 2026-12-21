@@ -66,4 +66,4 @@ El diseño inicial se mantuvo como base, pero el uso real mostró qué faltaba. 
 - **Entrevistar primero ahorró trabajo:** los bocetos sacaron a la luz dudas que habrían costado caro en el código.
 - **El primer diseño no es el final:** el uso real mostró lo que faltaba, como las reservas de repuestos y el detalle de la OT.
 - **Dibujar los datos antes de crear las tablas** hizo que las relaciones quedaran claras desde el inicio.
-- **Con el diseño claro, la IA rinde más:** como ya tenía definidos el flujo del taller, los módulos, las tablas con sus atributos y relaciones, los estados de cada proceso, la seguridad y los indicadores de cada widget, pude usar herramientas de IA para escribir el código, guiándolas con precisión y revisando cada resultado.
+- **Con el diseño claro, la IA rinde más:** como ya tenía definidos el flujo del taller, los módulos, las tablas con sus atributos y relaciones, los estados de cada proceso, la seguridad y los indicadores de cada widget, pude usar Claude, la IA de Anthropic, para escribir el código y los scripts de sincronización, guiándolas con precisión y revisando cada resultado.

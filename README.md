@@ -22,7 +22,7 @@
 - Vite + React + TypeScript (aplicación web)
 - Vercel (publicación)
 - Vitest y Testing Library (pruebas automáticas)
-- Herramientas de IA como apoyo para escribir el código
+- Claude (IA de Anthropic) como apoyo para escribir el código y los scripts de sincronización
 
 **Fuente del proyecto:** problema operativo real de **UCI Automotriz**, microempresa de servicio automotriz en Perú. Se publica con autorización del dueño.
 
@@ -65,7 +65,7 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 
 **Enfoque:** la solución se adaptó a los recursos del taller y se planteó como **una primera etapa piloto**: primero comprobar en el día a día que la mejora funciona (menos tiempo en cotizar, ingresos con fotos, vehículos con seguimiento) y, con esos resultados, decidir cómo seguir creciendo. También buscaba que **el dueño y los trabajadores se adaptaran al cambio poco a poco**: pasar del papel a registros digitales no es fácil para quien no está acostumbrado a la tecnología. Por eso se usaron herramientas accesibles y sencillas que el taller ya conocía (AppSheet y hojas de Google) para la captura, y una base de datos profesional para guardar todo. La base de datos ya tiene las tablas y los datos para **escalar** después sin empezar de cero.
 
-**Cómo se trabajó:** primero se definió el diseño completo a partir de la entrevista y los bocetos: el flujo del taller, los módulos, las tablas con sus atributos y relaciones, las reglas de negocio, los estados de cada proceso (por ejemplo, PENDIENTE, EN PROCESO, FINALIZADO o ENTREGADO), la seguridad por rol y **los indicadores que debía mostrar cada widget del dashboard**. Con ese diseño ya planteado, el código se desarrolló **con apoyo de herramientas de inteligencia artificial**. Yo guiaba cada paso, revisaba el resultado y lo probaba antes de darlo por terminado.
+**Cómo se trabajó:** primero se definió el diseño completo a partir de la entrevista y los bocetos: el flujo del taller, los módulos, las tablas con sus atributos y relaciones, las reglas de negocio, los estados de cada proceso (por ejemplo, PENDIENTE, EN PROCESO, FINALIZADO o ENTREGADO), la seguridad por rol y **los indicadores que debía mostrar cada widget del dashboard**. Con ese diseño ya planteado, el código de la aplicación y los scripts de sincronización se desarrollaron **con apoyo de Claude**, la inteligencia artificial de Anthropic. Yo guiaba cada paso, revisaba el resultado y lo probaba antes de darlo por terminado.
 
 | Problema | Qué se implementó |
 |---|---|
