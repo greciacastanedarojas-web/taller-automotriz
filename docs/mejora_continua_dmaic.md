@@ -35,9 +35,9 @@ Tiempos estimados por el dueño y los trabajadores antes del sistema:
 |---|---|---|
 | Hacer y enviar una cotización | **20 min por vehículo** | Llenar la hoja y escribir al dueño y al cliente |
 | Registrar el ingreso de un vehículo | **12 a 15 min** | Tomar fotos, escribir a mano y enviar las fotos al dueño y al cliente |
-| Ubicar las fotos de cada cliente | **~25 min** | Las fotos llegaban por WhatsApp y había que averiguar a qué cliente pertenecía cada una; algunas se perdían |
+| Ubicar las fotos de cada cliente | **aprox. 25 min** | Las fotos llegaban por WhatsApp y había que averiguar a qué cliente pertenecía cada una; algunas se perdían |
 | Cierre del día del dueño | **1 hora o más** | Calcular los ingresos del día y cuadrar el seguimiento y las finanzas |
-| Reclamos por daños | **~10 al mes** (entre 7 y 13) | Sin fotos del ingreso, el taller no podía demostrar que el daño ya existía |
+| Reclamos por daños | **aprox. 10 al mes** (entre 7 y 13) | Sin fotos del ingreso, el taller no podía demostrar que el daño ya existía |
 
 ---
 
@@ -88,9 +88,9 @@ La mejora se planteó como una **etapa piloto**, adaptada a los recursos del tal
 |---|---|---|
 | Cotización enviada al cliente | 20 min | **Menos de 3 min**, automático |
 | Informe de ingreso enviado al cliente | 12 a 15 min | **Menos de 3 min**, automático, con fotos |
-| Ubicar las fotos de un cliente | ~25 min, con fotos perdidas | Las fotos quedan en la ficha del cliente |
+| Ubicar las fotos de un cliente | aprox. 25 min, con fotos perdidas | Las fotos quedan en la ficha del cliente |
 | Cierre del día del dueño | 1 hora o más | **10 a 15 min** revisando el Dashboard |
-| Reclamos por daños | ~10 al mes | **~3 al mes** |
+| Reclamos por daños | aprox. 10 al mes | **aprox. 3 al mes** |
 
 **Plan de control**
 
@@ -109,4 +109,4 @@ La mejora se planteó como una **etapa piloto**, adaptada a los recursos del tal
 - Cada cotización e ingreso tiene un número único y no se duplica.
 - Cada rol ve solo lo que le corresponde.
 
-**Siguiente ciclo de mejora:** analizar los ~3 reclamos que aún llegan cada mes para encontrar su causa, y sumar indicadores como el tiempo promedio por orden de trabajo.
+**Siguiente ciclo de mejora:** analizar los 3 reclamos aproximados que aún llegan cada mes para encontrar su causa, y sumar indicadores como el tiempo promedio por orden de trabajo.

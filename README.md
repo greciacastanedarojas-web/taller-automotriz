@@ -98,9 +98,9 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 |---|---|---|
 | Cotización enviada al cliente | 20 min por vehículo | **Menos de 3 min**, automático |
 | Informe de ingreso enviado al cliente | 12 a 15 min | **Menos de 3 min**, con fotos |
-| Ubicar las fotos de un cliente | ~25 min, con fotos perdidas | En la ficha del cliente |
+| Ubicar las fotos de un cliente | aprox. 25 min, con fotos perdidas | En la ficha del cliente |
 | Cierre del día del dueño | 1 hora o más | **10 a 15 min** con el Dashboard |
-| Reclamos por daños | ~10 al mes | **~3 al mes** |
+| Reclamos por daños | aprox. 10 al mes | **aprox. 3 al mes** |
 
 *Valores aproximados, estimados por el dueño y los trabajadores. Análisis completo en [mejora continua (DMAIC)](docs/mejora_continua_dmaic.md).*
 
