@@ -1,4 +1,4 @@
-# SaaS de gestión para un taller automotriz
+# UCI Automotriz · SaaS de gestión para un taller automotriz
 
 **Automatización de procesos · Base de datos · Seguridad · Desarrollo web**
 
@@ -11,7 +11,7 @@
 
 ## 1. INFORMACIÓN GENERAL
 
-**Nombre del proyecto:** SaaS de gestión operativa, inventario, CRM y finanzas para un taller automotriz
+**Nombre del proyecto:** UCI Automotriz: SaaS de gestión operativa, inventario, CRM y finanzas
 
 **Especialidad:** Automatización de procesos · Desarrollo de software · Análisis de datos
 
@@ -23,7 +23,7 @@
 - Vercel (publicación)
 - Vitest y Testing Library (pruebas automáticas)
 
-**Fuente del proyecto:** problema operativo real de un taller automotriz en Perú. El nombre del negocio se reserva por confidencialidad.
+**Fuente del proyecto:** problema operativo real de **UCI Automotriz**, taller automotriz en Perú. Se publica con autorización del dueño.
 
 **Datos:** no se publica ningún dato real. Los clientes, vehículos, trabajadores, montos y capturas de este repositorio son **ficticios**.
 

@@ -1,6 +1,6 @@
 # Proceso de trabajo: de la entrevista al sistema
 
-> Este proyecto no empezó con código: empezó con una conversación con el dueño del taller.
+> Este proyecto no empezó con código: empezó con una conversación con el dueño de UCI Automotriz.
 
 ## 1. Cómo se desarrolló
 
