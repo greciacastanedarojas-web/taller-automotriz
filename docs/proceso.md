@@ -40,11 +40,6 @@ Las tablas de ventas, compras y repuestos vendidos, con los campos tributarios (
 
 ![Tablas de finanzas](../bocetos/04_tablas_finanzas.png)
 
-### 3.5 Los datos del CRM
-Seguimientos, actividades, campañas, clientes por campaña y oportunidades, con identificadores únicos (uuid).
-
-![Tablas del CRM](../bocetos/05_tablas_crm.png)
-
 ## 4. Del apunte al análisis: tableros ordenados
 Después de los bocetos, pasé los apuntes a limpio en tableros digitales. Así ordené los requerimientos antes de construir.
 
