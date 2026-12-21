@@ -12,6 +12,8 @@ Pantallas de la aplicación web. Los nombres de los clientes se reemplazaron por
 | 6 | [Inventario](06_inventario.png) | Stock físico, reservado y disponible, valor al costo promedio ponderado y kárdex |
 | 7 | [Correo de cotización](07_correo_cotizacion.png) | Correo automático con la cotización en PDF, enviado al guardar el formulario |
 | 8 | [Correo de informe de ingreso](08_correo_informe_ingreso.png) | Correo automático al cliente con el informe de ingreso en PDF |
+| 9 | [Aplicaciones de AppSheet](09_appsheet_aplicaciones.png) | Las dos apps del celular: Cotización e Ingreso de vehículos |
+| 10 | [Ficha del cliente en AppSheet](10_appsheet_ficha_cliente.png) | Datos del cliente, sus vehículos y sus ingresos con foto y descripción del daño |
 
 ## Dashboard
 ![Dashboard](01_dashboard.png)
@@ -37,3 +39,9 @@ Se envían solos al guardar el formulario en AppSheet, en menos de 3 minutos.
 ![Correo de cotización](07_correo_cotizacion.png)
 
 ![Correo de informe de ingreso](08_correo_informe_ingreso.png)
+
+## Registro en el celular (AppSheet)
+
+![Aplicaciones de AppSheet](09_appsheet_aplicaciones.png)
+
+![Ficha del cliente en AppSheet](10_appsheet_ficha_cliente.png)

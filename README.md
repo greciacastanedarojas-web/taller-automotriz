@@ -105,6 +105,13 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 | **Cotizaciones** | **Inventario** |
 | ![Cotizaciones](capturas/04_cotizaciones.png) | ![Inventario](capturas/06_inventario.png) |
 
+### Registro en el celular (AppSheet)
+Los trabajadores usan dos aplicaciones hechas en AppSheet: **Cotización** e **Ingreso de vehículos**. En la ficha de cada cliente se ven sus vehículos y sus ingresos, con la foto y la descripción del daño.
+
+| Aplicaciones | Ficha del cliente |
+|---|---|
+| ![Aplicaciones de AppSheet](capturas/09_appsheet_aplicaciones.png) | ![Ficha del cliente en AppSheet](capturas/10_appsheet_ficha_cliente.png) |
+
 ### Lo que recibe el cliente
 Al guardar el formulario en AppSheet, el sistema genera el PDF y lo envía por correo **en menos de 3 minutos**, sin que el trabajador haga nada más.
 
@@ -154,7 +161,7 @@ taller-automotriz/
 ├── bocetos/          (apuntes a mano del diseño inicial)
 ├── tableros/         (análisis ordenado: módulos, flujo y estructura de datos)
 ├── diagramas/        (diagramas en imagen + su fuente .mmd)
-├── capturas/         (6 pantallas, 2 correos de ejemplo y README con la galería)
+├── capturas/         (pantallas de la web y de AppSheet, correos de ejemplo y galería)
 └── .gitignore
 ```
 
