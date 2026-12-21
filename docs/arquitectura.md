@@ -1,31 +1,23 @@
 # Arquitectura de la solución
 
 ## 1. Propósito
-Este documento describe cómo está construido el sistema: sus piezas, cómo viajan los datos y dónde va cada cosa.
+Este documento describe cómo está construido el sistema de gestión del taller: qué piezas lo forman, cómo viajan los datos y qué hace cada función principal.
+
+La versión publicada usa solo datos ficticios.
 
 ## 2. Componentes
 
-### AppSheet + Google Sheets
-Son la herramienta de captura en el taller. Los trabajadores registran desde el celular:
-- **Ingresos de vehículos:** kilometraje, motivo, estado del tablero, testigos, parabrisas, carrocería, lunas y espejos, observaciones y foto.
-- **Cotizaciones:** servicios y repuestos, con o sin IGV.
+**AppSheet + Google Sheets**
+Formularios que los trabajadores usan desde el celular para registrar el **ingreso de vehículos** (con fotos de tablero, parabrisas, carrocería, lunas y espejos) y las **cotizaciones**.
 
-### Google Apps Script
-Son los scripts que leen cada registro nuevo o modificado y lo envían a Supabase **según su ID**. Así, si se reenvía un registro, se actualiza en lugar de duplicarse. Cada script tiene su propia clave, guardada en sus propiedades y no en el código.
+**Google Apps Script**
+Lee cada registro nuevo, lo envía a la base de datos, genera el PDF y lo manda por correo al cliente.
 
-### Supabase
-- **PostgreSQL:** las tablas del negocio.
-- **Auth:** el inicio de sesión con correo y contraseña.
-- **RLS:** reglas que deciden qué filas puede leer o modificar cada rol.
+**Supabase**
+Base de datos PostgreSQL con 35 tablas, inicio de sesión y permisos por rol (RLS).
 
-### Aplicación web (Vite + React + TypeScript)
-Es la interfaz de gestión. Usa `react-router-dom` para moverse entre los módulos y **solo la clave pública** de Supabase.
-
-### Vercel
-Publica la aplicación ya compilada. Tiene cabeceras de seguridad configuradas.
-
-### Hoja de Finanzas
-Es la hoja de Google que el negocio ya usaba para ventas, compras y gastos. El módulo Finanzas la **lee en vivo** y arma el resumen mensual.
+**Aplicación web (React + TypeScript, en Vercel)**
+Interfaz de gestión para el dueño y los trabajadores: estado de los vehículos, cotizaciones, órdenes de trabajo, inventario, CRM y finanzas.
 
 ## 3. Flujo de datos
 
@@ -35,18 +27,34 @@ Es la hoja de Google que el negocio ya usaba para ventas, compras y gastos. El m
 
 ![Flujo del taller](../diagramas/03_flujo_del_taller.png)
 
-## 5. Organización del código
+## 5. Funciones principales
 
-```text
-src/
-├── pages/    → una pantalla por archivo (por ejemplo, LoginPage.tsx o UsuariosPage.tsx)
-├── lib/      → lógica de cada módulo (finanzas.ts, crm.ts…), separada para poder probarla
-├── hooks/    → lógica compartida, como la sesión del usuario (useAuth.tsx)
-└── utils/    → funciones pequeñas reutilizables
-tests/        → pruebas automáticas con Vitest
-```
+| Función | Responsabilidad |
+|---|---|
+| `procesarInformesDeIngreso()` | Toma el siguiente ingreso, genera su PDF, lo sincroniza y lo envía por correo (una sola vez cada paso) |
+| `procesarCotizacionesPendientes()` | Registra la cotización y su detalle, genera el PDF y lo envía por correo |
+| `obtenerOCrearCliente()` / `obtenerOCrearVehiculo()` | Busca el cliente por documento y el vehículo por placa; si no existen, los crea |
+| `inv_preparar_ot()` | Reserva los repuestos que necesita una orden de trabajo |
+| `inv_recibir_compra()` | Ingresa una compra al stock y recalcula el costo promedio |
+| `inv_consumir_reserva()` | Registra lo que se usó en la orden y libera lo que sobró |
 
-## 6. Límites conocidos
-- La captura depende de AppSheet: si falla la sincronización, el registro queda en la hoja hasta el siguiente envío.
+El código está en la carpeta [src](../src/).
+
+## 6. Configuración esperada
+- **Propiedades del script:** `SUPABASE_URL` y `SUPABASE_KEY`. No se escriben en el código.
+- **Hojas de AppSheet:** `cotizacion`, `detalle`, `CLIENTES`, `VEHICULOS` e `INGRESOS`, con los encabezados que espera el código (por ejemplo, `NUMERO_COTIZACION`, `ENVIAR`, `NUMERO_INGRESO`, `URL_PDF`).
+- **Plantillas y carpetas:** el ID de la plantilla del PDF, la carpeta de Drive y el correo se reemplazan por marcadores (`REEMPLAZAR_CON_...`).
+- **Zona horaria:** America/Lima.
+
+## 7. Seguridad y privacidad
+- No publicar datos reales de clientes, placas, fotos ni montos.
+- No publicar claves, la dirección de la base de datos ni IDs de Drive.
+- La aplicación web usa solo la clave pública; los permisos se aplican en la base de datos.
+
+Más detalle en [seguridad](seguridad.md).
+
+## 8. Límites conocidos
+- La captura depende de AppSheet: si falla la sincronización, el registro espera en la hoja hasta el siguiente intento.
 - Finanzas depende de que la hoja de origen mantenga sus columnas.
-- Las cuentas de usuario las crea el administrador. Todavía no hay pantallas para cambiar ni recuperar la contraseña.
+- Las cuentas de usuario las crea el administrador; todavía no hay pantalla para recuperar la contraseña.
+- El sistema es una herramienta de apoyo: el dueño revisa y aprueba las cotizaciones y las órdenes.

@@ -12,10 +12,11 @@ La flecha punteada indica que el diseño **se fue ajustando** con el uso real: c
 Antes de diseñar nada, me reuní con el dueño para entender cómo trabajaba el taller y qué le preocupaba.
 
 **Problemas detectados:**
-- Los ingresos de vehículos, las cotizaciones y las órdenes estaban en registros dispersos, así que no se sabía en qué estado estaba cada auto.
-- El stock de repuestos no cuadraba con lo que se usaba en cada trabajo.
-- Las ventas, compras y gastos estaban en una hoja, sin una vista clara de la utilidad del mes.
-- No se hacía seguimiento a los clientes después del servicio.
+- **Cotizaciones lentas:** se hacían a mano y no llegaban al cliente en un formato formal.
+- **Ingresos sin fotos:** había reclamos de clientes por daños que ya existían al llegar (por ejemplo, el parabrisas), y no había cómo demostrarlo.
+- **Hojas de papel:** los registros manuales tomaban tiempo y se perdían o se malograban.
+- **Sin seguimiento:** el dueño no sabía qué vehículos entraban, cuáles estaban en proceso y cuáles salían.
+- **Inventario disperso y clientes olvidados:** no había registro de repuestos ni seguimiento para ofertas y oportunidades.
 
 ## 3. Bocetos: cómo ordené la información
 Con lo que salió de la entrevista, dibujé a mano el sistema antes de construirlo.

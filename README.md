@@ -35,7 +35,7 @@
 |---|---|
 | [Proceso de trabajo](docs/proceso.md) | De la entrevista con el dueño a los bocetos y al sistema final |
 | [Arquitectura de la solución](docs/arquitectura.md) | Componentes, flujo de datos y dónde va cada cosa |
-| [Reglas de negocio](docs/reglas_de_negocio.md) | Flujo del taller, inventario, comisiones, validaciones y límites |
+| [Reglas de negocio](docs/reglas_de_negocio.md) | Flujo del taller, inventario, finanzas, CRM y roles |
 | [Modelo de datos](docs/modelo_de_datos.md) | Tablas, columnas y relaciones |
 | [Seguridad](docs/seguridad.md) | Roles, permisos, claves y respaldos |
 | [Datos ficticios](ejemplos/) | Ejemplos de la estructura con información sintética |
@@ -44,114 +44,53 @@
 
 ---
 
-## 2. OBJETIVO
+## 2. PROBLEMA
 
-Construir un sistema que ordene todo el recorrido de un vehículo en el taller, **de la recepción a la entrega**, y que le muestre al dueño en un solo lugar:
-- el estado de cada trabajo;
-- el inventario de repuestos;
-- el seguimiento de los clientes;
-- el resultado financiero del mes.
+En la entrevista con el dueño del taller se detectaron cinco problemas:
 
----
+| Problema | Consecuencia |
+|---|---|
+| Cotizaciones hechas a mano | Tomaban tiempo y no llegaban al cliente en un formato formal |
+| Ingreso de vehículos sin registro formal ni fotos | Reclamos de clientes por daños que ya existían al llegar (por ejemplo, un parabrisas rajado) y el taller no podía demostrarlo |
+| Registros manuales en hojas de papel | Se perdían o se malograban, y a los trabajadores les tomaba tiempo llenarlos |
+| Sin seguimiento de los vehículos | El dueño no sabía qué autos entraban, cuáles estaban en proceso y cuáles salían |
+| Inventario disperso y clientes sin seguimiento | No se sabía qué repuestos había y no se aprovechaban ofertas ni oportunidades con clientes que ya venían |
 
-## 3. PLAN DE TRABAJO
+## 3. OBJETIVO
 
-### Paso 1. Entrevista y levantamiento del proceso
-- Entrevistar al dueño del taller para entender su forma de trabajo y sus problemas.
-- Dibujar a mano los módulos, el flujo y las tablas de datos ([ver bocetos](docs/proceso.md)).
-- Mapear el flujo real del taller: recepción, revisión y diagnóstico, cotización, orden de trabajo, servicio realizado y entrega.
-- Identificar los problemas: registros dispersos, stock de repuestos que no cuadraba y ningún seguimiento de clientes después del servicio.
-- Definir los módulos: Clientes y vehículos, Operación, Inventario, CRM y Finanzas.
+Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y darle al dueño una vista en un solo lugar del estado de los trabajos, el inventario, los clientes y el resultado del mes.
 
-### Paso 2. Diseño de datos
-- Diseñar las tablas y sus relaciones (cliente → vehículo → ingreso → cotización → orden de trabajo).
-- Definir los identificadores únicos para sincronizar sin duplicar.
-- Separar las tablas de detalle de cada orden de trabajo: hallazgos, trabajos adicionales, servicios, repuestos y observaciones.
+## 4. SOLUCIÓN
 
-### Paso 3. Captura y sincronización
-- Formularios en AppSheet para que los trabajadores registren desde el celular.
-- Scripts de Apps Script que pasan cada registro a Supabase **según su ID**.
+| Problema | Qué se implementó |
+|---|---|
+| Cotizaciones lentas | Formulario en AppSheet → PDF con número correlativo (COT-000001) enviado automáticamente por correo |
+| Reclamos por daños | **Registro fotográfico del ingreso** por formulario: tablero, testigos, parabrisas, carrocería, lunas y espejos, con informe PDF |
+| Hojas que se perdían | Todo queda en una base de datos central; el envío formal al cliente sale **en menos de 3 minutos** |
+| Sin seguimiento de vehículos | Aplicación web con el estado de cada ingreso, cotización y orden de trabajo |
+| Inventario y clientes | Módulo de inventario con reservas por orden de trabajo y módulo CRM con seguimientos, campañas y oportunidades |
 
-### Paso 4. Aplicación web
-- SaaS con módulos de Inicio, Clientes, Vehículos, Recepciones, Cotizaciones, Órdenes de trabajo, Inventario, CRM, Finanzas, y Usuarios y roles.
-- Informe de recepción en PDF con foto del vehículo.
-- Rediseño visual de todos los módulos.
+**Cómo funciona** ([ver arquitectura](docs/arquitectura.md)):
 
-### Paso 5. Seguridad y operación
-- Inicio de sesión obligatorio y roles de Administrador y Trabajador, aplicados en la base de datos con RLS.
-- Rotación de claves, respaldo nocturno y verificación de que no se publiquen secretos.
+1. **Captura:** los trabajadores registran desde el celular en AppSheet.
+2. **Sincronización:** Google Apps Script pasa cada registro a la base de datos, genera el PDF y lo envía por correo.
+3. **Base de datos:** Supabase (PostgreSQL) con 35 tablas y permisos por rol.
+4. **Aplicación web:** React + TypeScript, publicada en Vercel, con inicio de sesión.
 
-### Paso 6. Pruebas y validación
-- Pruebas automáticas de la lógica crítica.
-- Conciliación de los totales de Finanzas con la hoja de origen.
-- Prueba de permisos con un usuario de rol Trabajador.
+**Decisiones clave:**
+- **Sin duplicados:** cada registro viaja con su ID; si se reenvía, no se repite.
+- **El stock se calcula** a partir de los movimientos (compras, consumos, reservas), no se escribe a mano.
+- **La seguridad está en la base de datos:** el trabajador no ve Finanzas ni Usuarios aunque intente entrar por otro camino.
 
 ---
 
-## 4. PREGUNTAS CLAVE
+## 5. RESULTADOS
 
-1. ¿Cómo llevar los datos que se registran en el celular a una base de datos central **sin perder ni duplicar** registros?
-2. ¿Cómo garantizar que el stock de repuestos cuadre cuando se usan, se reservan o se devuelven en una orden de trabajo?
-3. ¿Cómo lograr que un trabajador vea solo lo que necesita, aunque intente entrar por otro camino?
-4. ¿Cómo darle al dueño una vista financiera confiable sin cambiar la hoja que ya usaba?
-
----
-
-## 5. QUÉ SE HIZO Y CÓMO
-
-La solución se organizó en cuatro capas:
-
-**1. Captura (AppSheet + Google Sheets)**
-Los trabajadores registran los ingresos de vehículos, con su revisión de tablero, testigos, parabrisas, carrocería y lunas, y también las cotizaciones.
-
-**2. Sincronización (Google Apps Script)**
-Cada registro se envía a Supabase usando su ID como llave, así que reenviarlo actualiza el registro en lugar de duplicarlo. Cada script usa su propia clave secreta, guardada fuera del código.
-
-**3. Base de datos (Supabase / PostgreSQL)**
-Guarda los clientes, vehículos, ingresos, cotizaciones, órdenes de trabajo, inventario, CRM y roles. Los permisos se aplican con **RLS** (seguridad por fila).
-
-**4. Aplicación web (Vite + React + TypeScript, en Vercel)**
-Es la interfaz de gestión. La lógica de cada módulo está separada de las pantallas para poder probarla.
-
-### Decisiones técnicas relevantes
-- **Sincronización por ID:** se pueden repetir los envíos sin crear duplicados.
-- **Stock calculado a partir de movimientos** (compras, consumos, reservas y ajustes), en lugar de un número que se edita a mano.
-- **Reservas de repuestos por orden de trabajo:** si la orden se anula, el stock vuelve.
-- **Permisos en la base de datos, no solo en la pantalla:** un trabajador no ve Finanzas ni Usuarios, ni puede borrar registros.
-- **Roles reservados por correo:** el rol se asigna solo cuando se crea la cuenta.
-- **Finanzas lee la hoja existente en vivo:** el dueño sigue trabajando como antes y gana una vista ordenada por mes.
-- **Script de publicación que se detiene** si detecta una clave secreta en el paquete.
-- **Respaldo nocturno automático, con una restauración probada.**
-
-### Decisiones de base de datos
-La base tiene **35 tablas** organizadas en 6 módulos ([ver modelo de datos](docs/modelo_de_datos.md)). Las decisiones principales:
-- **Migración de IDs numéricos a UUID** sin romper lo existente: las tablas antiguas conservan su número y ganan una columna UUID única.
-- **Llaves foráneas en todas las relaciones**, para que no exista, por ejemplo, una orden de trabajo de un vehículo inexistente.
-- **Validaciones con `CHECK`**: cantidades mayores a cero, kilometraje no negativo y estados que solo aceptan valores de una lista.
-- **Sincronización idempotente**: el ID de la hoja de origen se guarda como valor `UNIQUE`, así que reenviar un registro no lo duplica.
-- **Columnas calculadas**, como `stock_disponible = stock_actual − stock_reservado`.
-- **Permisos configurables**: rol → módulo → acción, guardados en tablas y auditados.
-
----
-
-## 6. RESULTADOS
-
-### Resultados funcionales comprobados
-- Sistema en producción con **10 módulos** de gestión.
-- Flujo completo del taller: recepción → diagnóstico → cotización → orden de trabajo → entrega.
-- Informe de recepción en PDF con foto del vehículo.
-- Inventario con costo promedio, reservas por orden y consumo de repuestos.
-- CRM con seguimientos, actividades, campañas con cupón y oportunidades.
-- Módulo de Finanzas con resumen mensual de ventas, compras y gastos.
-- Roles probados: el usuario Trabajador no accede a Finanzas, Usuarios ni Configuración.
-- Corrección de dos fallas de origen: ingresos que no llegaban a la base de datos y cotizaciones que se trababan.
-
-### Resultados de validación
-- **113 de 113 pruebas automáticas en verde**, más la comprobación de tipos y la compilación.
-- Totales de Finanzas **conciliados** con la hoja de origen, con la diferencia explicada por impuestos.
-- Restauración del respaldo **probada**.
-
----
+- Envío formal de cotizaciones e informes de ingreso al cliente **en menos de 3 minutos**.
+- Cada ingreso queda con **fotos y PDF** como respaldo ante reclamos.
+- Sistema en uso con **10 módulos**: inicio, clientes, vehículos, recepciones, cotizaciones, órdenes de trabajo, inventario, CRM, finanzas, y usuarios y roles.
+- **113 de 113 pruebas automáticas** en verde; totales de Finanzas conciliados con la hoja de origen.
+- Respaldo nocturno automático con una restauración probada.
 
 ## Capturas de la aplicación
 
@@ -163,33 +102,23 @@ La base tiene **35 tablas** organizadas en 6 módulos ([ver modelo de datos](doc
 
 Más pantallas (vehículos y órdenes de trabajo) en la carpeta [capturas](capturas/). Los nombres de clientes se reemplazaron por "Cliente demo".
 
-## 7. CONCLUSIONES
+## 6. CONCLUSIONES
 
-El proyecto demostró que un negocio pequeño puede tener un sistema de gestión a su medida combinando herramientas que ya conoce (hojas de Google, AppSheet) con una base de datos y una aplicación web.
+Un negocio pequeño puede tener un sistema a su medida combinando herramientas que ya conoce (AppSheet y hojas de Google) con una base de datos y una aplicación web.
 
-**Aprendizajes principales:**
-- **La seguridad va en la base de datos:** esconder un botón no protege nada.
-- **Sincronizar por ID evita los problemas más comunes:** registros duplicados y registros perdidos.
-- **El inventario se calcula, no se escribe:** así cualquier diferencia se puede rastrear hasta su origen.
-- **Documentar las reglas de negocio antes de programar** ahorra rehacer trabajo.
+**Aprendizajes:**
+- Entender el problema con el dueño antes de programar ahorra rehacer trabajo.
+- La seguridad va en la base de datos: esconder un botón no protege nada.
+- Sincronizar por ID evita registros duplicados y perdidos.
 
-### ¿Qué mejoraría con más tiempo o recursos?
-- Pruebas punta a punta del flujo completo, con Playwright.
-- Pantallas para que cada usuario cambie y recupere su contraseña.
-- Emisión de comprobantes electrónicos integrada.
-- Tablero de indicadores del taller, como tiempo promedio por orden, ticket promedio y clientes que vuelven.
-
-### ¿Qué destacaría en una entrevista?
-- Llevé un proceso real del papel a un sistema completo: datos, sincronización, aplicación, seguridad y pruebas.
-- Tomé decisiones de diseño pensando en la integridad de los datos.
-- Validé cada parte antes de darla por terminada.
+**Con más tiempo mejoraría:** pruebas automáticas del flujo completo, recuperación de contraseña, comprobantes electrónicos e indicadores del taller (tiempo por orden, ticket promedio, clientes que vuelven).
 
 ---
 
 ## Estructura del repositorio
 
 ```text
-taller-automotriz-saas/
+taller-automotriz/
 ├── README.md
 ├── docs/
 │   ├── proceso.md
