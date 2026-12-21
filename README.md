@@ -1,6 +1,6 @@
 # UCI Automotriz · SaaS de gestión para un taller automotriz
 
-**Automatización de procesos · Base de datos · Seguridad · Desarrollo web**
+**Mejora continua (DMAIC) · Automatización de procesos · Base de datos · Desarrollo web**
 
 [![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)](https://supabase.com/)
 [![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
@@ -34,6 +34,7 @@
 
 | Recurso | Descripción |
 |---|---|
+| [Mejora continua (DMAIC)](docs/mejora_continua_dmaic.md) | Definir, medir, analizar, mejorar y controlar: SIPOC, Ishikawa, 5 porqués y plan de control |
 | [Proceso de trabajo](docs/proceso.md) | De la entrevista con el dueño a los bocetos y al sistema final |
 | [Arquitectura de la solución](docs/arquitectura.md) | Componentes, flujo de datos y dónde va cada cosa |
 | [Reglas de negocio](docs/reglas_de_negocio.md) | Flujo del taller, inventario, finanzas, CRM y roles |
@@ -93,6 +94,15 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 
 ## 5. RESULTADOS
 
+| Actividad | Antes | Después |
+|---|---|---|
+| Cotización enviada al cliente | 20 min por vehículo | **Menos de 3 min**, automático |
+| Informe de ingreso enviado al cliente | 12 a 15 min | **Menos de 3 min**, con fotos |
+| Ubicar las fotos de un cliente | ~25 min, con fotos perdidas | En la ficha del cliente |
+| Visión del día para el dueño | 1 hora o más | Disponible en el Dashboard |
+
+*Tiempos de antes estimados por el dueño y los trabajadores. Análisis completo en [mejora continua (DMAIC)](docs/mejora_continua_dmaic.md).*
+
 - Envío formal de cotizaciones e informes de ingreso al cliente **en menos de 3 minutos**.
 - Cada ingreso queda con **fotos y PDF** como respaldo ante reclamos.
 - Sistema en uso con **10 módulos**: inicio, clientes, vehículos, recepciones, cotizaciones, órdenes de trabajo, inventario, CRM, finanzas, y usuarios y roles.
@@ -144,6 +154,7 @@ Un negocio pequeño puede tener un sistema a su medida combinando herramientas q
 taller-automotriz/
 ├── README.md
 ├── docs/
+│   ├── mejora_continua_dmaic.md
 │   ├── proceso.md
 │   ├── arquitectura.md
 │   ├── reglas_de_negocio.md
@@ -175,7 +186,7 @@ taller-automotriz/
 - El proyecto se publica con autorización del dueño del taller.
 
 ## Autora
-**Grecia Castañeda**. Proyecto de portafolio sobre automatización de procesos, desarrollo de software y gestión de datos para negocios reales.
+**Grecia Castañeda** · Yellow Belt certificada. Proyecto de portafolio sobre automatización de procesos, desarrollo de software y gestión de datos para negocios reales.
 
 ---
 *Proyecto de demostración. Todos los datos de ejemplo son ficticios.*
