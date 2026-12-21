@@ -104,6 +104,8 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 
 *Valores aproximados, estimados por el dueño y los trabajadores. Análisis completo en [mejora continua (DMAIC)](docs/mejora_continua_dmaic.md).*
 
+![Ishikawa: causa y efecto](tableros/mejora_2_ishikawa.png)
+
 - Envío formal de cotizaciones e informes de ingreso al cliente **en menos de 3 minutos**.
 - Cada ingreso queda con **fotos y PDF** como respaldo ante reclamos.
 - Sistema en uso con **10 módulos**: inicio, clientes, vehículos, recepciones, cotizaciones, órdenes de trabajo, inventario, CRM, finanzas, y usuarios y roles.
@@ -173,7 +175,7 @@ taller-automotriz/
 │   ├── 02_ingreso_vehiculos.gs            (informe de ingreso: PDF, base de datos y correo)
 │   └── 03_inventario_reservas.sql         (stock, reservas por OT, compras y consumo)
 ├── bocetos/          (apuntes a mano del diseño inicial)
-├── tableros/         (análisis ordenado: módulos, flujo y estructura de datos)
+├── tableros/         (análisis ordenado: módulos, flujo, datos, SIPOC e Ishikawa)
 ├── diagramas/        (diagramas en imagen + su fuente .mmd)
 ├── capturas/         (pantallas de la web y de AppSheet, correos de ejemplo y galería)
 └── .gitignore

@@ -17,6 +17,8 @@ Este proyecto se trabajó como una **mejora de procesos** en una microempresa, s
 
 **SIPOC del proceso**
 
+![SIPOC del proceso del taller](../tableros/mejora_1_sipoc.png)
+
 | Proveedores | Entradas | Proceso | Salidas | Clientes |
 |---|---|---|---|---|
 | Cliente | Vehículo y datos del cliente | 1. Recepción del vehículo | Informe de ingreso con fotos (PDF) | Cliente |
@@ -45,6 +47,8 @@ Tiempos estimados por el dueño y los trabajadores antes del sistema:
 
 **Diagrama de causa y efecto (Ishikawa)**
 Efecto: *registros lentos, perdidos y sin pruebas del estado del vehículo.*
+
+![Ishikawa: causa y efecto](../tableros/mejora_2_ishikawa.png)
 
 | Categoría | Causas |
 |---|---|
