@@ -37,7 +37,7 @@ Tiempos estimados por el dueño y los trabajadores antes del sistema:
 | Registrar el ingreso de un vehículo | **12 a 15 min** | Tomar fotos, escribir a mano y enviar las fotos al dueño y al cliente |
 | Ubicar las fotos de cada cliente | **~25 min** | Las fotos llegaban por WhatsApp y había que averiguar a qué cliente pertenecía cada una; algunas se perdían |
 | Cierre del día del dueño | **1 hora o más** | Calcular los ingresos del día y cuadrar el seguimiento y las finanzas |
-| Reclamos por daños | **7 a 13 al mes** | Sin fotos del ingreso, el taller no podía demostrar que el daño ya existía |
+| Reclamos por daños | **~10 al mes** (entre 7 y 13) | Sin fotos del ingreso, el taller no podía demostrar que el daño ya existía |
 
 ---
 
@@ -90,7 +90,7 @@ La mejora se planteó como una **etapa piloto**, adaptada a los recursos del tal
 | Informe de ingreso enviado al cliente | 12 a 15 min | **Menos de 3 min**, automático, con fotos |
 | Ubicar las fotos de un cliente | ~25 min, con fotos perdidas | Las fotos quedan en la ficha del cliente |
 | Cierre del día del dueño | 1 hora o más | **10 a 15 min** revisando el Dashboard |
-| Reclamos por daños | 7 a 13 al mes | **~3 al mes** |
+| Reclamos por daños | ~10 al mes | **~3 al mes** |
 
 **Plan de control**
 
