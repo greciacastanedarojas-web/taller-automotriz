@@ -23,7 +23,7 @@
 - Vercel (publicación)
 - Vitest y Testing Library (pruebas automáticas)
 
-**Fuente del proyecto:** problema operativo real de **UCI Automotriz**, taller automotriz en Perú. Se publica con autorización del dueño.
+**Fuente del proyecto:** problema operativo real de **UCI Automotriz**, microempresa de servicio automotriz en Perú. Se publica con autorización del dueño.
 
 **Datos:** no se publica ningún dato real. Los clientes, vehículos, trabajadores, montos y capturas de este repositorio son **ficticios**.
 
@@ -46,7 +46,7 @@
 
 ## 2. PROBLEMA
 
-En la entrevista con el dueño del taller se detectaron cinco problemas:
+UCI Automotriz es una **microempresa**: pocos trabajadores, un presupuesto limitado y todo el control en papel y en hojas sueltas. En la entrevista con el dueño se detectaron cinco problemas:
 
 | Problema | Consecuencia |
 |---|---|
@@ -61,6 +61,8 @@ En la entrevista con el dueño del taller se detectaron cinco problemas:
 Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y darle al dueño una vista en un solo lugar del estado de los trabajos, el inventario, los clientes y el resultado del mes.
 
 ## 4. SOLUCIÓN
+
+**Enfoque:** por el presupuesto de una microempresa, el proyecto se planteó como **una primera etapa de mejora**. Se usaron herramientas de bajo costo que el taller ya conocía (AppSheet y hojas de Google) para la captura, y una base de datos profesional para guardar todo. Así el taller empieza a ordenarse hoy, y la base de datos ya tiene las tablas y los datos para **escalar** después sin empezar de cero.
 
 | Problema | Qué se implementó |
 |---|---|
@@ -110,6 +112,8 @@ Un negocio pequeño puede tener un sistema a su medida combinando herramientas q
 - Entender el problema con el dueño antes de programar ahorra rehacer trabajo.
 - La seguridad va en la base de datos: esconder un botón no protege nada.
 - Sincronizar por ID evita registros duplicados y perdidos.
+
+**Cómo puede escalar:** la base de datos ya está preparada con 35 tablas, relaciones y permisos por rol. Con más presupuesto se puede reemplazar la captura en AppSheet por formularios propios de la aplicación, sumar más usuarios o sedes y conectar herramientas de análisis, sin rehacer el sistema.
 
 **Con más tiempo mejoraría:** pruebas automáticas del flujo completo, recuperación de contraseña, comprobantes electrónicos e indicadores del taller (tiempo por orden, ticket promedio, clientes que vuelven).
 
