@@ -31,16 +31,6 @@ El flujo de Operación: recepción → revisión y diagnóstico → cotización 
 
 ![Flujo de operación](../bocetos/02_flujo_operacion.png)
 
-### 3.3 Los datos de la operación
-Qué información guarda cada etapa y cómo se conectan: cliente → vehículo → ingreso, y la cotización con su detalle.
-
-![Tablas de operación](../bocetos/03_tablas_operacion.png)
-
-### 3.4 Los datos de finanzas
-Las tablas de ventas, compras y repuestos vendidos, con los campos tributarios (base imponible, IGV y crédito fiscal) y las comisiones.
-
-![Tablas de finanzas](../bocetos/04_tablas_finanzas.png)
-
 ## 4. Del apunte al análisis: tableros ordenados
 Después de los bocetos, pasé los apuntes a limpio en tableros digitales. Así ordené los requerimientos antes de construir.
 
