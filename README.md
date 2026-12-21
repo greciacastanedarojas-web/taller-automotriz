@@ -22,6 +22,7 @@
 - Vite + React + TypeScript (aplicación web)
 - Vercel (publicación)
 - Vitest y Testing Library (pruebas automáticas)
+- Herramientas de IA como apoyo para escribir el código
 
 **Fuente del proyecto:** problema operativo real de **UCI Automotriz**, microempresa de servicio automotriz en Perú. Se publica con autorización del dueño.
 
@@ -62,7 +63,9 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 
 ## 4. SOLUCIÓN
 
-**Enfoque:** para que la inversión fuera gradual y acorde al tamaño del negocio, el proyecto se planteó como **una primera etapa de mejora**. Se usaron herramientas accesibles que el taller ya conocía (AppSheet y hojas de Google) para la captura, y una base de datos profesional para guardar todo. Así el taller empieza a ordenarse hoy, y la base de datos ya tiene las tablas y los datos para **escalar** después sin empezar de cero.
+**Enfoque:** la solución se adaptó a los recursos del taller y se planteó como **una primera etapa piloto**: primero comprobar en el día a día que la mejora funciona (menos tiempo en cotizar, ingresos con fotos, vehículos con seguimiento) y, con esos resultados, decidir cómo seguir creciendo. Por eso se usaron herramientas accesibles que el taller ya conocía (AppSheet y hojas de Google) para la captura, y una base de datos profesional para guardar todo. La base de datos ya tiene las tablas y los datos para **escalar** después sin empezar de cero.
+
+**Cómo se trabajó:** primero se definió el diseño completo a partir de la entrevista y los bocetos: módulos, tablas, atributos, relaciones, reglas de negocio y seguridad por rol. Con ese diseño ya planteado, el código se desarrolló **con apoyo de herramientas de inteligencia artificial**. Yo guiaba cada paso, revisaba el resultado y lo probaba antes de darlo por terminado.
 
 | Problema | Qué se implementó |
 |---|---|
