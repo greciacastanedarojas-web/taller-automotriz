@@ -16,6 +16,9 @@ Lee cada registro nuevo, lo envía a la base de datos, genera el PDF y lo manda 
 **Supabase**
 Base de datos PostgreSQL con 35 tablas, inicio de sesión y permisos por rol (RLS).
 
+**Hoja de Finanzas (Google Sheets)**
+Donde el dueño y el administrador registran ventas, compras y gastos, como prefería el dueño. La aplicación la lee para mostrar el resumen en el Dashboard y en Finanzas.
+
 **Aplicación web (React + TypeScript, en Vercel)**
 Interfaz de gestión para el dueño y los trabajadores: estado de los vehículos, cotizaciones, órdenes de trabajo, inventario, CRM y finanzas.
 

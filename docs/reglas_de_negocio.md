@@ -23,6 +23,7 @@ Resume las reglas que aplica el sistema, definidas con el dueño del taller.
 - El costo se lleva como **costo promedio** de las compras.
 
 ## 5. Finanzas
+- Las finanzas las registran **solo el dueño y el administrador**, en Google Sheets, por decisión del dueño. La aplicación solo las lee para mostrar el resumen.
 - Ventas, compras y gastos se registran con su comprobante, separando base imponible e IGV.
 - La comisión de repuestos se reparte entre el trabajador y el taller con un porcentaje configurable.
 

@@ -82,6 +82,8 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 3. **Base de datos:** Supabase (PostgreSQL) con 35 tablas y permisos por rol.
 4. **Aplicación web:** React + TypeScript, publicada en Vercel, con inicio de sesión.
 
+**Finanzas, a pedido del dueño:** las ventas, compras y gastos los registran **solo el dueño y el administrador**, directamente en Google Sheets, porque el dueño prefirió seguir trabajando de esa forma. Lo que le faltaba era una **visión general** de sus números. Por eso la aplicación lee esa hoja y la muestra ordenada en el **Dashboard** y en el módulo de Finanzas, sin cambiar su forma de registrar.
+
 **Decisiones clave:**
 - **Sin duplicados:** cada registro viaja con su ID; si se reenvía, no se repite.
 - **El stock se calcula** a partir de los movimientos (compras, consumos, reservas), no se escribe a mano.
