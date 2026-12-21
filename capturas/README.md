@@ -10,6 +10,8 @@ Pantallas de la aplicación web. Los nombres de los clientes se reemplazaron por
 | 4 | [Cotizaciones](04_cotizaciones.png) | Estado de aprobación, importe cotizado por mes y cotizaciones aprobadas sin orden de trabajo |
 | 5 | [Órdenes de trabajo](05_ordenes_de_trabajo.png) | Seguimiento por estado, prioridad y técnico asignado |
 | 6 | [Inventario](06_inventario.png) | Stock físico, reservado y disponible, valor al costo promedio ponderado y kárdex |
+| 7 | [Correo de cotización](07_correo_cotizacion.png) | Correo automático con la cotización en PDF, enviado al guardar el formulario |
+| 8 | [Correo de informe de ingreso](08_correo_informe_ingreso.png) | Correo automático al cliente con el informe de ingreso en PDF |
 
 ## Dashboard
 ![Dashboard](01_dashboard.png)
@@ -28,3 +30,10 @@ Pantallas de la aplicación web. Los nombres de los clientes se reemplazaron por
 
 ## Inventario
 ![Inventario](06_inventario.png)
+
+## Correos que recibe el cliente
+Se envían solos al guardar el formulario en AppSheet, en menos de 3 minutos.
+
+![Correo de cotización](07_correo_cotizacion.png)
+
+![Correo de informe de ingreso](08_correo_informe_ingreso.png)

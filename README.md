@@ -102,6 +102,13 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 | **Cotizaciones** | **Inventario** |
 | ![Cotizaciones](capturas/04_cotizaciones.png) | ![Inventario](capturas/06_inventario.png) |
 
+### Lo que recibe el cliente
+Al guardar el formulario en AppSheet, el sistema genera el PDF y lo envía por correo **en menos de 3 minutos**, sin que el trabajador haga nada más.
+
+| Cotización | Informe de ingreso |
+|---|---|
+| ![Correo con la cotización](capturas/07_correo_cotizacion.png) | ![Correo con el informe de ingreso](capturas/08_correo_informe_ingreso.png) |
+
 Más pantallas (vehículos y órdenes de trabajo) en la carpeta [capturas](capturas/). Los nombres de clientes se reemplazaron por "Cliente demo".
 
 ## 6. CONCLUSIONES
@@ -144,7 +151,7 @@ taller-automotriz/
 ├── bocetos/          (apuntes a mano del diseño inicial)
 ├── tableros/         (análisis ordenado: módulos, flujo y estructura de datos)
 ├── diagramas/        (diagramas en imagen + su fuente .mmd)
-├── capturas/         (6 pantallas de la aplicación + README con la galería)
+├── capturas/         (6 pantallas, 2 correos de ejemplo y README con la galería)
 └── .gitignore
 ```
 
