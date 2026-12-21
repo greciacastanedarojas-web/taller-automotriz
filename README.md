@@ -46,7 +46,7 @@
 
 ## 2. PROBLEMA
 
-UCI Automotriz es una **microempresa**: pocos trabajadores, un presupuesto limitado y todo el control en papel y en hojas sueltas. En la entrevista con el dueño se detectaron cinco problemas:
+UCI Automotriz es una **microempresa**: pocos trabajadores y todo el control en papel y en hojas sueltas. En la entrevista con el dueño se detectaron cinco problemas:
 
 | Problema | Consecuencia |
 |---|---|
@@ -62,7 +62,7 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 
 ## 4. SOLUCIÓN
 
-**Enfoque:** por el presupuesto de una microempresa, el proyecto se planteó como **una primera etapa de mejora**. Se usaron herramientas de bajo costo que el taller ya conocía (AppSheet y hojas de Google) para la captura, y una base de datos profesional para guardar todo. Así el taller empieza a ordenarse hoy, y la base de datos ya tiene las tablas y los datos para **escalar** después sin empezar de cero.
+**Enfoque:** para que la inversión fuera gradual y acorde al tamaño del negocio, el proyecto se planteó como **una primera etapa de mejora**. Se usaron herramientas accesibles que el taller ya conocía (AppSheet y hojas de Google) para la captura, y una base de datos profesional para guardar todo. Así el taller empieza a ordenarse hoy, y la base de datos ya tiene las tablas y los datos para **escalar** después sin empezar de cero.
 
 | Problema | Qué se implementó |
 |---|---|
@@ -113,7 +113,7 @@ Un negocio pequeño puede tener un sistema a su medida combinando herramientas q
 - La seguridad va en la base de datos: esconder un botón no protege nada.
 - Sincronizar por ID evita registros duplicados y perdidos.
 
-**Cómo puede escalar:** la base de datos ya está preparada con 35 tablas, relaciones y permisos por rol. Con más presupuesto se puede reemplazar la captura en AppSheet por formularios propios de la aplicación, sumar más usuarios o sedes y conectar herramientas de análisis, sin rehacer el sistema.
+**Cómo puede escalar:** la base de datos ya está preparada con 35 tablas, relaciones y permisos por rol. En una siguiente etapa se puede reemplazar la captura en AppSheet por formularios propios de la aplicación, sumar más usuarios o sedes y conectar herramientas de análisis, sin rehacer el sistema.
 
 **Con más tiempo mejoraría:** pruebas automáticas del flujo completo, recuperación de contraseña, comprobantes electrónicos e indicadores del taller (tiempo por orden, ticket promedio, clientes que vuelven).
 
