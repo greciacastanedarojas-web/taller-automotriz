@@ -120,6 +120,8 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 | ![Dashboard](capturas/01_dashboard.png) | ![Recepción de vehículos](capturas/02_recepcion_vehiculos.png) |
 | **Cotizaciones** | **Inventario** |
 | ![Cotizaciones](capturas/04_cotizaciones.png) | ![Inventario](capturas/06_inventario.png) |
+| **CRM** | |
+| ![CRM](capturas/12_crm.png) | |
 
 ### Registro en el celular (AppSheet)
 Los trabajadores usan dos aplicaciones hechas en AppSheet: **Cotización** e **Ingreso de vehículos**. En la ficha de cada cliente se ven sus vehículos y sus ingresos, con la foto y la descripción del daño.

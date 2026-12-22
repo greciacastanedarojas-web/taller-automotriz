@@ -15,6 +15,7 @@ Pantallas de la aplicación web y de AppSheet, y correos que recibe el cliente. 
 | 9 | [Aplicaciones de AppSheet](09_appsheet_aplicaciones.png) | Las dos apps del celular: Cotización e Ingreso de vehículos |
 | 10 | [Ficha del cliente en AppSheet](10_appsheet_ficha_cliente.png) | Datos del cliente, sus vehículos y sus ingresos con foto y descripción del daño |
 | 11 | [Detalle de un producto con foto](11_inventario_foto_producto.png) | Foto del producto, stock físico, reservado y disponible, costo promedio y movimientos |
+| 12 | [CRM](12_crm.png) | Seguimiento comercial de clientes: seguimientos pendientes y vencidos, oportunidades, actividades y campañas |
 
 ## Dashboard
 ![Dashboard](01_dashboard.png)
@@ -50,3 +51,7 @@ Se envían solos al guardar el formulario en AppSheet, en menos de 3 minutos.
 ## Inventario: detalle de un producto con foto
 
 ![Detalle de un producto con foto](11_inventario_foto_producto.png)
+
+## CRM
+
+![CRM](12_crm.png)
