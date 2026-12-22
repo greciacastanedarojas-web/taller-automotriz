@@ -110,7 +110,7 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 
 - Cada ingreso queda con **fotos y PDF** como respaldo ante reclamos.
 - Sistema en uso con **10 módulos**: inicio, clientes, vehículos, recepciones, cotizaciones, órdenes de trabajo, inventario, CRM, finanzas, y usuarios y roles.
-- Pruebas automáticas de la lógica crítica; totales de Finanzas conciliados con la hoja de origen.
+- **130 de 130 pruebas automáticas** en verde, más la revisión de tipos sin errores; totales de Finanzas conciliados con la hoja de origen.
 - Respaldo nocturno automático con una restauración probada.
 
 ## Capturas de la aplicación
