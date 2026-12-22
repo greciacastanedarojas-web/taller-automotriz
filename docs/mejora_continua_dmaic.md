@@ -120,4 +120,6 @@ Con el sistema ya en uso, se sumaron dos mejoras pedidas en el día a día:
 
 Cada mejora se probó primero en desarrollo y se publicó solo con la autorización del taller.
 
+![Detalle de un producto con foto](../capturas/11_inventario_foto_producto.png)
+
 **Siguiente ciclo de mejora:** analizar los 3 reclamos aproximados que aún llegan cada mes para encontrar su causa, y sumar indicadores como el tiempo promedio por orden de trabajo.

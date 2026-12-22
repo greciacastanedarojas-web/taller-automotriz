@@ -14,6 +14,7 @@ Pantallas de la aplicación web. Los nombres de los clientes se reemplazaron por
 | 8 | [Correo de informe de ingreso](08_correo_informe_ingreso.png) | Correo automático al cliente con el informe de ingreso en PDF |
 | 9 | [Aplicaciones de AppSheet](09_appsheet_aplicaciones.png) | Las dos apps del celular: Cotización e Ingreso de vehículos |
 | 10 | [Ficha del cliente en AppSheet](10_appsheet_ficha_cliente.png) | Datos del cliente, sus vehículos y sus ingresos con foto y descripción del daño |
+| 11 | [Detalle de un producto con foto](11_inventario_foto_producto.png) | Foto del producto, stock físico, reservado y disponible, costo promedio y movimientos |
 
 ## Dashboard
 ![Dashboard](01_dashboard.png)
@@ -45,3 +46,7 @@ Se envían solos al guardar el formulario en AppSheet, en menos de 3 minutos.
 ![Aplicaciones de AppSheet](09_appsheet_aplicaciones.png)
 
 ![Ficha del cliente en AppSheet](10_appsheet_ficha_cliente.png)
+
+## Inventario: detalle de un producto con foto
+
+![Detalle de un producto con foto](11_inventario_foto_producto.png)

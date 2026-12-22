@@ -134,7 +134,7 @@ Al guardar el formulario en AppSheet, el sistema genera el PDF y lo envía por c
 |---|---|
 | ![Correo con la cotización](capturas/07_correo_cotizacion.png) | ![Correo con el informe de ingreso](capturas/08_correo_informe_ingreso.png) |
 
-Más pantallas (vehículos y órdenes de trabajo) en la carpeta [capturas](capturas/). Los nombres de clientes se reemplazaron por "Cliente demo".
+Más pantallas (vehículos, órdenes de trabajo y detalle de un producto con foto) en la carpeta [capturas](capturas/). Los nombres de clientes se reemplazaron por "Cliente demo".
 
 ## 6. CONCLUSIONES
 
