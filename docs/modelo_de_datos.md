@@ -97,7 +97,7 @@
 
 ### repuestos (catálogo)
 - **PK:** `id_repuesto_uuid`
-- **Campos:** codigo, nombre, marca, categoria, unidad_medida, stock_actual, stock_minimo, stock_reservado, stock_disponible (calculado), precio_compra, precio_venta, costo_ultimo, costo_promedio
+- **Campos:** codigo, nombre, marca, categoria, unidad_medida, stock_actual, stock_minimo, stock_reservado, stock_disponible (calculado), precio_compra, precio_venta, costo_ultimo, costo_promedio, foto_ruta (foto del producto, opcional)
 - **Reglas:** `codigo` único · stocks `≥ 0` · `stock_disponible = stock_actual − stock_reservado`
 
 ### movimientos_inventario

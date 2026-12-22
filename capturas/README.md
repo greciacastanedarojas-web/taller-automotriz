@@ -1,6 +1,6 @@
 # Capturas
 
-Pantallas de la aplicación web. Los nombres de los clientes se reemplazaron por **"Cliente demo"**; las placas y montos son de registros de prueba.
+Pantallas de la aplicación web y de AppSheet, y correos que recibe el cliente. Los nombres de los clientes se reemplazaron por **"Cliente demo"**; las placas y montos son de registros de prueba.
 
 | # | Pantalla | Qué muestra |
 |---|---|---|

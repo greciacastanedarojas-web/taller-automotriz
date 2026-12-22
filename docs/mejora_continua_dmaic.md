@@ -19,14 +19,6 @@ Este proyecto se trabajó como una **mejora de procesos** en una microempresa, s
 
 ![SIPOC del proceso del taller](../tableros/mejora_1_sipoc.png)
 
-| Proveedores | Entradas | Proceso | Salidas | Clientes |
-|---|---|---|---|---|
-| Cliente | Vehículo y datos del cliente | 1. Recepción del vehículo | Informe de ingreso con fotos (PDF) | Cliente |
-| Trabajador | Fotos del estado del vehículo | 2. Revisión y diagnóstico | Cotización (PDF) | Dueño |
-| Dueño | Servicios y repuestos | 3. Cotización | Vehículo reparado | |
-| Proveedor de repuestos | Precios | 4. Orden de trabajo | Resumen del día | |
-| | | 5. Entrega | | |
-
 ---
 
 ## 2. Medir: cómo estaba antes
@@ -49,14 +41,6 @@ Tiempos estimados por el dueño y los trabajadores antes del sistema:
 Efecto: *registros lentos, perdidos y sin pruebas del estado del vehículo.*
 
 ![Ishikawa: causa y efecto](../tableros/mejora_2_ishikawa.png)
-
-| Categoría | Causas |
-|---|---|
-| **Método** | Ingreso y cotización en papel · fotos enviadas por WhatsApp sin vínculo con el cliente · cierre del día manual |
-| **Mano de obra** | Los trabajadores dedican mucho tiempo a escribir y enviar · el dueño no está acostumbrado a herramientas digitales |
-| **Herramientas** | No hay un sistema central · las hojas se pierden o se malogran |
-| **Medición** | No hay indicadores · no se sabe en qué estado está cada vehículo |
-| **Información** | Inventario disperso · sin seguimiento de clientes para ofertas |
 
 **5 porqués: reclamos por daños**
 

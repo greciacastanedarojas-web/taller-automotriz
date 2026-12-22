@@ -13,7 +13,7 @@
 
 **Nombre del proyecto:** UCI Automotriz: SaaS de gestión operativa, inventario, CRM y finanzas
 
-**Especialidad:** Automatización de procesos · Desarrollo de software · Análisis de datos
+**Especialidad:** Mejora continua · Automatización de procesos · Desarrollo de software · Análisis de datos
 
 **Tecnologías utilizadas:**
 - AppSheet y Google Sheets (captura de datos en el taller)
@@ -26,7 +26,7 @@
 
 **Fuente del proyecto:** problema operativo real de **UCI Automotriz**, microempresa de servicio automotriz en Perú. Se publica con autorización del dueño.
 
-**Datos:** no se publica ningún dato real. Los clientes, vehículos, trabajadores, montos y capturas de este repositorio son **ficticios**.
+**Datos:** no se publica ningún dato real. Los archivos de ejemplo son **ficticios** y, en las capturas, los clientes se reemplazaron por "Cliente demo".
 
 ---
 
@@ -42,7 +42,7 @@
 | [Seguridad](docs/seguridad.md) | Roles, permisos, claves y respaldos |
 | [Datos ficticios](ejemplos/) | Ejemplos de la estructura con información sintética |
 | [Código fuente](src/) | Fragmentos representativos, sin claves ni datos reales |
-| [Capturas](capturas/) | Pantallas del sistema con datos ficticios |
+| [Capturas](capturas/) | Pantallas de la web y de AppSheet, y correos al cliente |
 
 ---
 
@@ -53,10 +53,14 @@ UCI Automotriz es una **microempresa**: pocos trabajadores y todo el control en 
 | Problema | Consecuencia |
 |---|---|
 | Cotizaciones hechas a mano | Tomaban tiempo y no llegaban al cliente en un formato formal |
-| Ingreso de vehículos sin registro formal ni fotos | Reclamos de clientes por daños que ya existían al llegar (por ejemplo, un parabrisas rajado) y el taller no podía demostrarlo |
+| Ingreso de vehículos sin registro formal ni fotos | Reclamos de clientes por daños que ya existían al llegar (por ejemplo, un daño en el parabrisas) y el taller no podía demostrarlo |
 | Registros manuales en hojas de papel | Se perdían o se malograban, y a los trabajadores les tomaba tiempo llenarlos |
 | Sin seguimiento de los vehículos | El dueño no sabía qué autos entraban, cuáles estaban en proceso y cuáles salían |
 | Inventario disperso y clientes sin seguimiento | No se sabía qué repuestos había y no se aprovechaban ofertas ni oportunidades con clientes que ya venían |
+
+**Causas principales** (análisis completo en [mejora continua (DMAIC)](docs/mejora_continua_dmaic.md)):
+
+![Ishikawa: causa y efecto](tableros/mejora_2_ishikawa.png)
 
 ## 3. OBJETIVO
 
@@ -72,7 +76,7 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 |---|---|
 | Cotizaciones lentas | Formulario en AppSheet → PDF con número correlativo (COT-000001) enviado automáticamente por correo |
 | Reclamos por daños | **Registro fotográfico del ingreso** por formulario: tablero, testigos, parabrisas, carrocería, lunas y espejos, con informe PDF |
-| Hojas que se perdían | Todo queda en una base de datos central; el envío formal al cliente sale **en menos de 3 minutos** |
+| Hojas y fotos que se perdían | Todo queda en una base de datos central, con las fotos unidas a cada cliente y vehículo |
 | Sin seguimiento de vehículos | Aplicación web con el estado de cada ingreso, cotización y orden de trabajo |
 | Inventario y clientes | Módulo de inventario con reservas por orden de trabajo, **foto de cada producto** y buscador al registrar compras; módulo CRM con seguimientos, campañas y oportunidades |
 
@@ -83,7 +87,7 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 3. **Base de datos:** Supabase (PostgreSQL) con 35 tablas y permisos por rol.
 4. **Aplicación web:** React + TypeScript, publicada en Vercel, con inicio de sesión.
 
-**Finanzas, a pedido del dueño:** las ventas, compras y gastos los registran **solo el dueño y el administrador**, directamente en Google Sheets, porque el dueño prefirió seguir trabajando de esa forma. Lo que le faltaba era una **visión general** de sus números. Por eso la aplicación lee esa hoja y la muestra ordenada en el **Dashboard** y en el módulo de Finanzas, sin cambiar su forma de registrar.
+**Finanzas, a pedido del dueño:** las ventas, compras y gastos los registran **solo el dueño y el administrador**, directamente en Google Sheets, porque el dueño prefirió seguir trabajando de esa forma. Lo que le faltaba era una **visión general** de sus números. Por eso la aplicación toma los datos de esa hoja y los muestra ordenados en el **Dashboard** y en el módulo de Finanzas, sin cambiar su forma de registrar.
 
 **Decisiones clave:**
 - **Sin duplicados:** cada registro viaja con su ID; si se reenvía, no se repite.
@@ -104,12 +108,9 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 
 *Valores aproximados, estimados por el dueño y los trabajadores. Análisis completo en [mejora continua (DMAIC)](docs/mejora_continua_dmaic.md).*
 
-![Ishikawa: causa y efecto](tableros/mejora_2_ishikawa.png)
-
-- Envío formal de cotizaciones e informes de ingreso al cliente **en menos de 3 minutos**.
 - Cada ingreso queda con **fotos y PDF** como respaldo ante reclamos.
 - Sistema en uso con **10 módulos**: inicio, clientes, vehículos, recepciones, cotizaciones, órdenes de trabajo, inventario, CRM, finanzas, y usuarios y roles.
-- **113 de 113 pruebas automáticas** en verde; totales de Finanzas conciliados con la hoja de origen.
+- Pruebas automáticas de la lógica crítica; totales de Finanzas conciliados con la hoja de origen.
 - Respaldo nocturno automático con una restauración probada.
 
 ## Capturas de la aplicación
@@ -184,12 +185,12 @@ taller-automotriz/
 ## Seguridad y privacidad
 - No se publican datos de clientes, trabajadores ni montos reales del negocio.
 - No se publican claves, direcciones de la base de datos ni IDs de Google Drive o Sheets.
-- Las capturas se toman con datos ficticios.
+- En las capturas, los datos de clientes se reemplazaron por datos de prueba.
 - La aplicación real no se enlaza: tiene datos reales protegidos por inicio de sesión.
 - El proyecto se publica con autorización del dueño del taller.
 
 ## Autora
-**Grecia Castañeda** · Yellow Belt certificada. Proyecto de portafolio sobre automatización de procesos, desarrollo de software y gestión de datos para negocios reales.
+**Grecia Castañeda** · Yellow Belt certificada. Proyecto de portafolio sobre mejora continua, automatización de procesos, desarrollo de software y gestión de datos para negocios reales.
 
 ---
-*Proyecto de demostración. Todos los datos de ejemplo son ficticios.*
+*Proyecto real publicado con autorización del dueño. Los datos de ejemplo son ficticios.*
