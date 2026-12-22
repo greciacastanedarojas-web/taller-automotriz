@@ -113,4 +113,11 @@ La mejora se planteó como una **etapa piloto**, adaptada a los recursos del tal
 - Cada cotización e ingreso tiene un número único y no se duplica.
 - Cada rol ve solo lo que le corresponde.
 
+**Mejora continua en marcha: inventario (diciembre 2026)**
+Con el sistema ya en uso, se sumaron dos mejoras pedidas en el día a día:
+- **Foto de cada producto:** el trabajador reconoce el repuesto a simple vista y evita confundir productos parecidos.
+- **Buscador al registrar una compra:** se encuentra el producto escribiendo su código, nombre, marca o categoría, sin recorrer toda la lista.
+
+Cada mejora se probó primero en desarrollo y se publicó solo con la autorización del taller.
+
 **Siguiente ciclo de mejora:** analizar los 3 reclamos aproximados que aún llegan cada mes para encontrar su causa, y sumar indicadores como el tiempo promedio por orden de trabajo.

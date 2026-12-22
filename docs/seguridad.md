@@ -24,7 +24,13 @@ Se comprobó entrando como Trabajador e intentando leer las tablas restringidas 
 - Verificación en dos pasos en las cuentas principales.
 - Revisión mensual: respaldo, usuarios activos, permisos para compartir, alertas de la base de datos y sincronización.
 
-## 5. Privacidad en este repositorio
+## 5. Fotos de productos
+- Se guardan en un almacenamiento **privado**: no tienen una dirección pública.
+- Solo las ve quien tiene permiso para consultar el inventario, mediante un enlace temporal que vence en 1 hora.
+- Solo puede subirlas quien tiene permiso para crear o editar productos.
+- Las fotos no se sobrescriben ni se borran desde la aplicación, y se reducen de tamaño antes de subirlas.
+
+## 6. Privacidad en este repositorio
 - Todos los datos de ejemplo son ficticios.
 - No se publican claves, direcciones de la base de datos ni IDs de archivos.
 - Las capturas se toman con datos ficticios.

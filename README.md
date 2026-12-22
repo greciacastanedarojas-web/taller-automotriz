@@ -74,7 +74,7 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 | Reclamos por daños | **Registro fotográfico del ingreso** por formulario: tablero, testigos, parabrisas, carrocería, lunas y espejos, con informe PDF |
 | Hojas que se perdían | Todo queda en una base de datos central; el envío formal al cliente sale **en menos de 3 minutos** |
 | Sin seguimiento de vehículos | Aplicación web con el estado de cada ingreso, cotización y orden de trabajo |
-| Inventario y clientes | Módulo de inventario con reservas por orden de trabajo y módulo CRM con seguimientos, campañas y oportunidades |
+| Inventario y clientes | Módulo de inventario con reservas por orden de trabajo, **foto de cada producto** y buscador al registrar compras; módulo CRM con seguimientos, campañas y oportunidades |
 
 **Cómo funciona** ([ver arquitectura](docs/arquitectura.md)):
 
