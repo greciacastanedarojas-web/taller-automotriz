@@ -13,6 +13,10 @@ Este proyecto se trabajó como una **mejora de procesos** en una microempresa, s
 - Saber qué vehículos entran, cuáles están en proceso y cuáles salen.
 - Cuadrar los ingresos y el seguimiento del día sin perder una hora o más.
 
+**Objetivo:**
+- **Automatizar y agilizar** el ingreso de vehículos, **con registro fotográfico como respaldo ante reclamos**, y las cotizaciones, para que el cliente reciba su informe y su cotización de forma **rápida y formal**.
+- Darle al dueño una vista en un solo lugar del estado de los trabajos, el inventario, los clientes y el resultado del mes.
+
 **Alcance:** recepción del vehículo, cotización, seguimiento de órdenes de trabajo y cierre del día.
 
 **SIPOC del proceso**
@@ -42,13 +46,36 @@ Efecto: *registros lentos, perdidos y sin pruebas del estado del vehículo.*
 
 ![Ishikawa: causa y efecto](../tableros/mejora_2_ishikawa.png)
 
-**5 porqués: reclamos por daños**
+**5 porqués: una causa raíz por cada problema principal**
 
+**A. Cotizaciones e ingresos lentos**
+1. ¿Por qué el cliente tardaba en recibir su cotización o su informe de ingreso? → Al trabajador le tomaba de 12 a 20 minutos prepararlos y enviarlos.
+2. ¿Por qué tomaba tanto tiempo? → Los datos se escribían a mano y luego se enviaban por WhatsApp al dueño y al cliente.
+3. ¿Por qué a mano y por WhatsApp? → No había un formulario ni un formato digital para registrar.
+4. ¿Por qué no lo había? → El registro dependía de hojas de papel y del trabajo manual de cada persona.
+5. ¿Por qué dependía de eso? → **No existía un proceso estándar y automatizado de registro y envío.** ← causa raíz
+
+**B. Reclamos por daños**
 1. ¿Por qué hay reclamos que el taller no puede rechazar? → No hay prueba de que el daño ya existía.
 2. ¿Por qué no hay prueba? → No se encuentra la foto del ingreso.
 3. ¿Por qué no se encuentra? → Las fotos se enviaban por WhatsApp y se mezclaban o se perdían.
 4. ¿Por qué se mezclaban? → La foto no quedaba unida al cliente ni al vehículo.
 5. ¿Por qué no quedaba unida? → **No había un proceso estándar de ingreso con registro fotográfico.** ← causa raíz
+
+**C. El dueño sin una vista general del taller**
+1. ¿Por qué el cierre del día tomaba 1 hora o más? → El dueño calculaba los ingresos y revisaba el seguimiento a mano.
+2. ¿Por qué a mano? → La información estaba repartida en papeles, hojas sueltas y mensajes.
+3. ¿Por qué estaba repartida? → Ingresos, cotizaciones, trabajos, inventario y finanzas se registraban cada uno por su lado.
+4. ¿Por qué no se unían? → No había un lugar donde se juntaran los datos.
+5. ¿Por qué no lo había? → **No existía un sistema central con indicadores.** ← causa raíz
+
+**De la causa raíz al objetivo**
+
+| Causa raíz | Objetivo del proyecto | Resultado |
+|---|---|---|
+| A. Sin proceso estándar y automatizado de registro y envío | Automatizar y agilizar el ingreso y las cotizaciones | De 12 a 20 min a **menos de 3 min** |
+| B. Sin proceso de ingreso con registro fotográfico | Registro fotográfico como respaldo ante reclamos | De aprox. 10 a **aprox. 3 reclamos al mes** |
+| C. Sin sistema central con indicadores | Vista del dueño en un solo lugar | Cierre del día de 1 hora o más a **10 a 15 min** |
 
 ---
 

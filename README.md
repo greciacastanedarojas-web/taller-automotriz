@@ -64,7 +64,7 @@ UCI Automotriz es una **microempresa**: pocos trabajadores y todo el control en 
 
 ## 3. OBJETIVO
 
-**Automatizar y agilizar** el ingreso de vehículos y las cotizaciones, para que el cliente reciba su informe y su cotización de forma **rápida y formal**.
+**Automatizar y agilizar** el ingreso de vehículos, **con registro fotográfico como respaldo ante reclamos**, y las cotizaciones, para que el cliente reciba su informe y su cotización de forma **rápida y formal**.
 
 Además, darle al dueño una vista en un solo lugar del estado de los trabajos, el inventario, los clientes y el resultado del mes.
 
