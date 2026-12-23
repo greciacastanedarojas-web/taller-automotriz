@@ -68,7 +68,7 @@ Ordenar el recorrido de cada vehículo, **de la recepción a la entrega**, y dar
 
 ## 4. SOLUCIÓN
 
-**Enfoque:** la solución se adaptó a los recursos del taller y se planteó como **una primera etapa piloto**: primero comprobar en el día a día que la mejora funciona (menos tiempo en cotizar, ingresos con fotos, vehículos con seguimiento) y, con esos resultados, decidir cómo seguir creciendo. También buscaba que **el dueño y los trabajadores se adaptaran al cambio poco a poco**: pasar del papel a registros digitales no es fácil para quien no está acostumbrado a la tecnología. Por eso se usaron herramientas accesibles y sencillas que el taller ya conocía (AppSheet y hojas de Google) para la captura, y una base de datos profesional para guardar todo. La base de datos ya tiene las tablas y los datos para **escalar** después sin empezar de cero.
+**Enfoque:** la solución se adaptó a los recursos del taller y se planteó como **una primera etapa piloto**: primero comprobar en el día a día que la mejora funciona (menos tiempo en cotizar, ingresos con fotos, vehículos con seguimiento) y, con esos resultados, decidir cómo seguir creciendo. También buscaba que **el dueño y los trabajadores se adaptaran al cambio poco a poco**: pasar del papel a registros digitales no es fácil para quien no está acostumbrado a la tecnología. Por eso se partió de lo que el taller ya usaba, **las hojas de cálculo de Google**, y se sumó **AppSheet**, una herramienta nueva para ellos pero sencilla: crea formularios para el celular a partir de esas mismas hojas. Así la captura se hizo con herramientas accesibles, y una base de datos profesional para guardar todo. La base de datos ya tiene las tablas y los datos para **escalar** después sin empezar de cero.
 
 **Cómo se trabajó:** primero se definió el diseño completo a partir de la entrevista y los bocetos: el flujo del taller, los módulos, las tablas con sus atributos y relaciones, las reglas de negocio, los estados de cada proceso (por ejemplo, PENDIENTE, EN PROCESO, FINALIZADO o ENTREGADO), la seguridad por rol y **los indicadores que debía mostrar cada widget del dashboard**. Con ese diseño ya planteado, el código de la aplicación y los scripts de sincronización se desarrollaron **con apoyo de Claude**, la inteligencia artificial de Anthropic, que también ayudó a **mejorar las relaciones entre las tablas**. Yo guiaba cada paso, revisaba el resultado y lo probaba antes de darlo por terminado.
 
@@ -141,7 +141,7 @@ Más pantallas (vehículos, órdenes de trabajo y detalle de un producto con fot
 
 ## 6. CONCLUSIONES
 
-Un negocio pequeño puede tener un sistema a su medida combinando herramientas que ya conoce (AppSheet y hojas de Google) con una base de datos y una aplicación web.
+Un negocio pequeño puede tener un sistema a su medida partiendo de lo que ya usa (hojas de cálculo de Google), sumando herramientas sencillas como AppSheet y conectándolas con una base de datos y una aplicación web.
 
 **Aprendizajes:**
 - Entender el problema con el dueño antes de programar ahorra rehacer trabajo.
