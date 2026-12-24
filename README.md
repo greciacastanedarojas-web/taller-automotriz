@@ -122,8 +122,8 @@ Además, darle al dueño una vista en un solo lugar del estado de los trabajos, 
 | ![Dashboard](capturas/01_dashboard.png) | ![Recepción de vehículos](capturas/02_recepcion_vehiculos.png) |
 | **Cotizaciones** | **Inventario** |
 | ![Cotizaciones](capturas/04_cotizaciones.png) | ![Inventario](capturas/06_inventario.png) |
-| **CRM** | **Registro de ingresos con foto e informe PDF** |
-| ![CRM](capturas/12_crm.png) | ![Registro de ingresos](capturas/14_registro_ingresos.png) |
+| **CRM** | |
+| ![CRM](capturas/12_crm.png) | |
 
 ### Registro en el celular (AppSheet)
 Los trabajadores usan dos aplicaciones hechas en AppSheet: **Cotización** e **Ingreso de vehículos**. En la ficha de cada cliente se ven sus vehículos y sus ingresos, con la foto y la descripción del daño.
@@ -139,11 +139,23 @@ Al guardar el formulario en AppSheet, el sistema genera el PDF y lo envía por c
 |---|---|
 | ![Correo con la cotización](capturas/07_correo_cotizacion.png) | ![Correo con el informe de ingreso](capturas/08_correo_informe_ingreso.png) |
 
-**El informe de ingreso en PDF** que se adjunta al correo, con la inspección visual y el registro fotográfico ([ver PDF de ejemplo](ejemplos/informe_ingreso_demo.pdf)):
+### Ejemplo de una recepción de vehículo
 
-![Informe de ingreso en PDF](capturas/13_informe_ingreso_demo.png)
+> **Modelo de ejemplo con datos ficticios.** Así se ve una recepción en el sistema, pero el cliente, el vehículo y las fotos no son reales: las fotos son ilustraciones que reemplazan a las tomadas en el taller.
 
-*Ejemplo con datos ficticios; las fotos son ilustraciones.*
+**1. La recepción en la aplicación web:** la foto tomada en AppSheet llega sincronizada y el informe PDF queda listo para ver o descargar.
+
+![Registro de ingresos](capturas/14_registro_ingresos.png)
+
+**2. La inspección visual del informe:** el estado de cada parte del vehículo al llegar. En este ejemplo, el parabrisas ya tenía una rajadura.
+
+![Inspección visual](capturas/15_recepcion_ejemplo_inspeccion.png)
+
+**3. El registro fotográfico del informe:** foto frontal, posterior, del tablero con el kilometraje y de los daños visibles. Es el respaldo del taller ante un reclamo.
+
+![Registro fotográfico](capturas/16_recepcion_ejemplo_fotos.png)
+
+[Ver el informe de ingreso completo en PDF](ejemplos/informe_ingreso_demo.pdf)
 
 Más pantallas (vehículos, órdenes de trabajo y detalle de un producto con foto) en la carpeta [capturas](capturas/). Los nombres de clientes se reemplazaron por "Cliente demo".
 

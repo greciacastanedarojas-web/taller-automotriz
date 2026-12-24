@@ -18,6 +18,8 @@ Pantallas de la aplicación web y de AppSheet, y correos que recibe el cliente. 
 | 12 | [CRM](12_crm.png) | Seguimiento comercial de clientes: seguimientos pendientes y vencidos, oportunidades, actividades y campañas |
 | 13 | [Informe de ingreso en PDF](13_informe_ingreso_demo.png) | Ejemplo del PDF que recibe el cliente: datos, inspección visual y registro fotográfico (fotos ilustrativas) |
 | 14 | [Registro de ingresos](14_registro_ingresos.png) | Detalle de un ingreso: foto sincronizada desde AppSheet, observaciones y su informe en PDF para ver o descargar (foto ilustrativa) |
+| 15 | [Ejemplo: inspección visual](15_recepcion_ejemplo_inspeccion.png) | Estado de cada parte del vehículo al ingreso (modelo con datos ficticios) |
+| 16 | [Ejemplo: registro fotográfico](16_recepcion_ejemplo_fotos.png) | Fotos frontal, posterior, del tablero y de los daños (ilustraciones) |
 
 ## Dashboard
 ![Dashboard](01_dashboard.png)
@@ -65,3 +67,9 @@ Se envían solos al guardar el formulario en AppSheet, en menos de 3 minutos.
 ## Registro de ingresos
 
 ![Registro de ingresos](14_registro_ingresos.png)
+
+## Ejemplo de una recepción (datos ficticios)
+
+![Inspección visual](15_recepcion_ejemplo_inspeccion.png)
+
+![Registro fotográfico](16_recepcion_ejemplo_fotos.png)
