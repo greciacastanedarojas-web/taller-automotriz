@@ -71,11 +71,13 @@ Efecto: *registros lentos, perdidos y sin pruebas del estado del vehículo.*
 
 **De la causa raíz al objetivo**
 
-| Causa raíz | Objetivo del proyecto | Resultado |
+| Causa raíz | Objetivo del proyecto | Situación inicial (medida en el paso 2) |
 |---|---|---|
-| A. Sin proceso estándar y automatizado de registro y envío | Automatizar y agilizar el ingreso y las cotizaciones | De 12 a 20 min a **menos de 3 min** |
-| B. Sin proceso de ingreso con registro fotográfico | Registro fotográfico como respaldo ante reclamos | De aprox. 10 a **aprox. 3 reclamos al mes** |
-| C. Sin sistema central con indicadores | Vista del dueño en un solo lugar | Cierre del día de 1 hora o más a **10 a 15 min** |
+| A. Sin proceso estándar y automatizado de registro y envío | Automatizar y agilizar el ingreso y las cotizaciones | 12 a 20 min por registro |
+| B. Sin proceso de ingreso con registro fotográfico | Registro fotográfico como respaldo ante reclamos | aprox. 10 reclamos al mes |
+| C. Sin sistema central con indicadores | Vista del dueño en un solo lugar | Cierre del día de 1 hora o más |
+
+*Los resultados después de la mejora se miden en el paso 5 (Controlar).*
 
 ---
 
