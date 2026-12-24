@@ -168,7 +168,11 @@ Un negocio pequeño puede tener un sistema a su medida partiendo de lo que ya us
 
 **Cómo puede escalar:** la base de datos ya está preparada con 35 tablas, relaciones y permisos por rol. Cuando el taller crezca o abra más sedes, se puede pasar el registro de AppSheet a una **aplicación móvil propia**, con todo en un solo sistema. También se puede **enviar el PDF directamente al cliente por WhatsApp**, sumar más usuarios y conectar herramientas de análisis, sin rehacer el sistema.
 
-**Con más tiempo mejoraría:** pruebas automáticas del flujo completo, recuperación de contraseña, comprobantes electrónicos e indicadores del taller (tiempo por orden, ticket promedio, clientes que vuelven).
+**Próximos pasos:**
+1. **Comprobantes electrónicos (SUNAT):** emitir boletas y facturas desde el sistema. Hoy se hacen aparte, son obligatorios y llevan tiempo. Se conectaría con un proveedor autorizado, sin construirlo desde cero.
+2. **Aprobación de la cotización por el cliente:** el cliente recibe un enlace y toca "Aceptar" o "Rechazar". El estado de la cotización se actualiza solo y ya no hay que llamar ni escribir para saber si aprobó.
+3. **Aplicación móvil propia, cuando sea necesario:** AppSheet se mantiene mientras siga funcionando bien. Se reemplazaría por una aplicación propia conectada directo a la base de datos solo si el costo por usuario sube con más trabajadores o sedes, o si la sincronización empieza a fallar. Así se elimina el paso intermedio por la hoja de Google y todo queda en un solo sistema.
+4. **Base de datos lista para más demanda:** cuando el taller crezca, pasar a un plan profesional con soporte, recuperación de datos a un momento exacto y monitoreo. Como la base de datos es PostgreSQL estándar, también se puede mudar a otro proveedor de nube sin rehacer las tablas.
 
 ---
 
