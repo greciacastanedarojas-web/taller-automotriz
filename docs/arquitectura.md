@@ -11,7 +11,7 @@ La versión publicada usa solo datos ficticios.
 Formularios que los trabajadores usan desde el celular para registrar el **ingreso de vehículos** (con fotos de tablero, parabrisas, carrocería, lunas y espejos) y las **cotizaciones**.
 
 **Google Apps Script**
-Lee cada registro nuevo, lo envía a la base de datos, genera el PDF y lo manda por correo al cliente.
+Lee cada registro nuevo, lo envía a la base de datos y genera el PDF. El PDF y los datos se envían **automáticamente al correo del taller**, que manejan los trabajadores; ellos lo reenvían al cliente por correo o por WhatsApp.
 
 **Supabase**
 Base de datos PostgreSQL con 35 tablas, inicio de sesión y permisos por rol (RLS).
@@ -34,8 +34,8 @@ Interfaz de gestión para el dueño y los trabajadores: estado de los vehículos
 
 | Función | Responsabilidad |
 |---|---|
-| `procesarInformesDeIngreso()` | Toma el siguiente ingreso, genera su PDF, lo sincroniza y lo envía por correo (una sola vez cada paso) |
-| `procesarCotizacionesPendientes()` | Registra la cotización y su detalle, genera el PDF y lo envía por correo |
+| `procesarInformesDeIngreso()` | Toma el siguiente ingreso, genera su PDF, lo sincroniza y lo envía al correo del taller (una sola vez cada paso) |
+| `procesarCotizacionesPendientes()` | Registra la cotización y su detalle, genera el PDF y lo envía al correo del taller |
 | `obtenerOCrearCliente()` / `obtenerOCrearVehiculo()` | Busca el cliente por documento y el vehículo por placa; si no existen, los crea |
 | `inv_preparar_ot()` | Reserva los repuestos que necesita una orden de trabajo |
 | `inv_recibir_compra()` | Ingresa una compra al stock y recalcula el costo promedio |
@@ -59,5 +59,5 @@ Más detalle en [seguridad](seguridad.md).
 ## 8. Límites conocidos
 - La captura depende de AppSheet: si falla la sincronización, el registro espera en la hoja hasta el siguiente intento.
 - Finanzas depende de que la hoja de origen mantenga sus columnas.
-- Las cuentas de usuario las crea el administrador; todavía no hay pantalla para recuperar la contraseña.
-- El sistema es una herramienta de apoyo: el dueño revisa y aprueba las cotizaciones y las órdenes.
+- Las cuentas de usuario las crea el administrador.
+- Los trabajadores aprueban las cotizaciones del día a día; si un trabajo es grande o sale de sus límites, el dueño da el visto bueno, igual que con las órdenes de trabajo.

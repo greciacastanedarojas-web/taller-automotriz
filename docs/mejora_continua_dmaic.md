@@ -87,7 +87,7 @@ La mejora se planteó como una **etapa piloto**, adaptada a los recursos del tal
 |---|---|
 | Ingreso sin proceso estándar ni fotos | Formulario de ingreso en AppSheet con checklist y fotos unidas al cliente y al vehículo |
 | Cotización a mano | Formulario de cotización con PDF y número correlativo (COT-000001) |
-| Envío manual al dueño y al cliente | Envío automático del PDF por correo |
+| Envío manual al dueño y al cliente | El PDF llega solo al correo del taller y los trabajadores lo reenvían al cliente por correo o WhatsApp |
 | Hojas que se pierden | Todos los registros quedan en una base de datos central |
 | Sin seguimiento de vehículos | Aplicación web con el estado de cada vehículo, cotización y orden de trabajo |
 | Cierre del día manual | Dashboard con ventas, gastos, flujo neto y trabajos del período |
@@ -101,8 +101,8 @@ La mejora se planteó como una **etapa piloto**, adaptada a los recursos del tal
 
 | Actividad | Antes | Después |
 |---|---|---|
-| Cotización enviada al cliente | 20 min | **Menos de 3 min**, automático |
-| Informe de ingreso enviado al cliente | 12 a 15 min | **Menos de 3 min**, automático, con fotos |
+| Cotización lista para el cliente | 20 min | **Menos de 3 min**: el PDF llega solo al correo del taller |
+| Informe de ingreso listo para el cliente | 12 a 15 min | **Menos de 3 min**, automático, con fotos |
 | Ubicar las fotos de un cliente | aprox. 25 min, con fotos perdidas | Las fotos quedan en la ficha del cliente |
 | Cierre del día del dueño | 1 hora o más | **10 a 15 min** revisando el Dashboard |
 | Reclamos por daños | aprox. 10 al mes | **aprox. 3 al mes** |

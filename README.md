@@ -42,7 +42,7 @@
 | [Seguridad](docs/seguridad.md) | Roles, permisos, claves y respaldos |
 | [Datos ficticios](ejemplos/) | Ejemplos de la estructura con información sintética |
 | [Código fuente](src/) | Fragmentos representativos, sin claves ni datos reales |
-| [Capturas](capturas/) | Pantallas de la web y de AppSheet, y correos al cliente |
+| [Capturas](capturas/) | Pantallas de la web y de AppSheet, y correos con el PDF |
 
 ---
 
@@ -76,7 +76,7 @@ Además, darle al dueño una vista en un solo lugar del estado de los trabajos, 
 
 | Problema | Qué se implementó |
 |---|---|
-| Cotizaciones lentas | Formulario en AppSheet → PDF con número correlativo (COT-000001) enviado automáticamente por correo |
+| Cotizaciones lentas | Formulario en AppSheet → PDF con número correlativo (COT-000001) enviado automáticamente al correo del taller, listo para reenviar al cliente |
 | Reclamos por daños | **Registro fotográfico del ingreso** por formulario: tablero, testigos, parabrisas, carrocería, lunas y espejos, con informe PDF |
 | Hojas y fotos que se perdían | Todo queda en una base de datos central, con las fotos unidas a cada cliente y vehículo |
 | Sin seguimiento de vehículos | Aplicación web con el estado de cada ingreso, cotización y orden de trabajo |
@@ -85,7 +85,7 @@ Además, darle al dueño una vista en un solo lugar del estado de los trabajos, 
 **Cómo funciona** ([ver arquitectura](docs/arquitectura.md)):
 
 1. **Captura:** los trabajadores registran desde el celular en AppSheet.
-2. **Sincronización:** Google Apps Script pasa cada registro a la base de datos, genera el PDF y lo envía por correo.
+2. **Sincronización:** Google Apps Script pasa cada registro a la base de datos, genera el PDF y lo envía automáticamente al **correo del taller**; los trabajadores lo reenvían al cliente por correo o WhatsApp.
 3. **Base de datos:** Supabase (PostgreSQL) con 35 tablas y permisos por rol.
 4. **Aplicación web:** React + TypeScript, publicada en Vercel, con inicio de sesión.
 
@@ -102,8 +102,8 @@ Además, darle al dueño una vista en un solo lugar del estado de los trabajos, 
 
 | Actividad | Antes | Después |
 |---|---|---|
-| Cotización enviada al cliente | 20 min por vehículo | **Menos de 3 min**, automático |
-| Informe de ingreso enviado al cliente | 12 a 15 min | **Menos de 3 min**, con fotos |
+| Cotización lista para el cliente | 20 min por vehículo | **Menos de 3 min**: el PDF llega solo al correo del taller |
+| Informe de ingreso listo para el cliente | 12 a 15 min | **Menos de 3 min**, con fotos |
 | Ubicar las fotos de un cliente | aprox. 25 min, con fotos perdidas | En la ficha del cliente |
 | Cierre del día del dueño | 1 hora o más | **10 a 15 min** con el Dashboard |
 | Reclamos por daños | aprox. 10 al mes | **aprox. 3 al mes** |
@@ -132,8 +132,8 @@ Los trabajadores usan dos aplicaciones hechas en AppSheet: **Cotización** e **I
 |---|---|
 | ![Aplicaciones de AppSheet](capturas/09_appsheet_aplicaciones.png) | ![Ficha del cliente en AppSheet](capturas/10_appsheet_ficha_cliente.png) |
 
-### Lo que recibe el cliente
-Al guardar el formulario en AppSheet, el sistema genera el PDF y lo envía por correo **en menos de 3 minutos**, sin que el trabajador haga nada más.
+### El PDF que llega al correo del taller
+Al guardar el formulario en AppSheet, el sistema genera el PDF y lo envía **automáticamente al correo del taller en menos de 3 minutos**. Desde ahí, los trabajadores lo reenvían al cliente por correo o por WhatsApp.
 
 | Cotización | Informe de ingreso |
 |---|---|
@@ -193,7 +193,7 @@ taller-automotriz/
 │   └── informe_ingreso_demo.pdf
 ├── src/
 │   ├── README.md        (fragmentos de código sin claves ni datos reales)
-│   ├── 01_sincronizacion_cotizaciones.gs  (AppSheet → base de datos + PDF + correo)
+│   ├── 01_sincronizacion_cotizaciones.gs  (AppSheet → base de datos + PDF + correo del taller)
 │   ├── 02_ingreso_vehiculos.gs            (informe de ingreso: PDF, base de datos y correo)
 │   └── 03_inventario_reservas.sql         (stock, reservas por OT, compras y consumo)
 ├── bocetos/          (apuntes a mano del diseño inicial)

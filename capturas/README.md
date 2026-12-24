@@ -1,6 +1,6 @@
 # Capturas
 
-Pantallas de la aplicación web y de AppSheet, y correos que recibe el cliente. Los nombres de los clientes se reemplazaron por **"Cliente demo"**; las placas y montos son de registros de prueba.
+Pantallas de la aplicación web y de AppSheet, y correos con el PDF. Los nombres de los clientes se reemplazaron por **"Cliente demo"**; las placas y montos son de registros de prueba.
 
 | # | Pantalla | Qué muestra |
 |---|---|---|
@@ -11,7 +11,7 @@ Pantallas de la aplicación web y de AppSheet, y correos que recibe el cliente. 
 | 5 | [Órdenes de trabajo](05_ordenes_de_trabajo.png) | Seguimiento por estado, prioridad y técnico asignado |
 | 6 | [Inventario](06_inventario.png) | Stock físico, reservado y disponible, valor al costo promedio ponderado y kárdex |
 | 7 | [Correo de cotización](07_correo_cotizacion.png) | Correo automático con la cotización en PDF, enviado al guardar el formulario |
-| 8 | [Correo de informe de ingreso](08_correo_informe_ingreso.png) | Correo automático al cliente con el informe de ingreso en PDF |
+| 8 | [Correo de informe de ingreso](08_correo_informe_ingreso.png) | Correo automático al taller con el informe de ingreso en PDF, listo para reenviar al cliente |
 | 9 | [Aplicaciones de AppSheet](09_appsheet_aplicaciones.png) | Las dos apps del celular: Cotización e Ingreso de vehículos |
 | 10 | [Ficha del cliente en AppSheet](10_appsheet_ficha_cliente.png) | Datos del cliente, sus vehículos y sus ingresos con foto y descripción del daño |
 | 11 | [Detalle de un producto con foto](11_inventario_foto_producto.png) | Foto del producto, stock físico, reservado y disponible, costo promedio y movimientos |
@@ -39,8 +39,8 @@ Pantallas de la aplicación web y de AppSheet, y correos que recibe el cliente. 
 ## Inventario
 ![Inventario](06_inventario.png)
 
-## Correos que recibe el cliente
-Se envían solos al guardar el formulario en AppSheet, en menos de 3 minutos.
+## Correos con el PDF
+Llegan solos al correo del taller al guardar el formulario en AppSheet, en menos de 3 minutos. Los trabajadores los reenvían al cliente por correo o WhatsApp.
 
 ![Correo de cotización](07_correo_cotizacion.png)
 

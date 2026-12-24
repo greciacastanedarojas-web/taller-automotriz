@@ -6,7 +6,7 @@ Resume las reglas que aplica el sistema, definidas con el dueño del taller.
 ## 2. Recorrido de un vehículo
 | Etapa | Qué se registra |
 |---|---|
-| Ingreso | Cliente, vehículo, kilometraje, motivo y **fotos del estado del vehículo**; se genera un PDF que se envía al cliente |
+| Ingreso | Cliente, vehículo, kilometraje, motivo y **fotos del estado del vehículo**; se genera un PDF que llega al correo del taller y se reenvía al cliente |
 | Diagnóstico | Hallazgos del técnico |
 | Cotización | Servicios y repuestos, con o sin IGV; se envía en PDF |
 | Orden de trabajo | Técnico, estado, prioridad y repuestos reservados |
