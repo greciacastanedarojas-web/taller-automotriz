@@ -6,7 +6,7 @@
 **Cómo leer este documento**
 - **PK** (llave primaria): identifica cada registro; no se repite.
 - **FK** (llave foránea): apunta a la PK de otra tabla; así se conectan las tablas.
-- `──<` en los diagramas significa **uno a muchos**: por ejemplo, un cliente tiene muchos vehículos.
+- `──<` en los diagramas significa **uno a muchos**.
 
 ---
 
