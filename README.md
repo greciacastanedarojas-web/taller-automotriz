@@ -113,7 +113,7 @@ Además, darle al dueño una vista en un solo lugar del estado de los trabajos, 
 - Cada ingreso queda con **fotos y PDF** como respaldo ante reclamos.
 - Sistema en uso con **10 módulos**: inicio, clientes, vehículos, recepciones, cotizaciones, órdenes de trabajo, inventario, CRM, finanzas, y usuarios y roles.
 - **130 de 130 pruebas automáticas** en verde, más la revisión de tipos sin errores; totales de Finanzas conciliados con la hoja de origen.
-- Respaldo nocturno automático con una restauración probada.
+- Respaldo nocturno automático con una restauración probada y auditoría semanal del administrador.
 
 ## Capturas de la aplicación
 

@@ -18,11 +18,11 @@ Se comprobó entrando como Trabajador e intentando leer las tablas restringidas 
 - El script de publicación revisa el paquete y **cancela la publicación** si encuentra una clave secreta.
 
 ## 4. Otras medidas
-- Las hojas de Google dejaron de compartirse con "cualquiera con el enlace".
-- Cabeceras de seguridad en el hosting.
-- Respaldo automático todas las noches, guardado 30 días, con una restauración probada.
+- Los archivos en la nube (hojas, fotos y PDF) no se comparten con enlaces públicos: solo acceden las cuentas autorizadas.
+- La página web tiene configuradas protecciones de seguridad en el servidor donde está publicada.
+- Respaldo automático todas las noches, guardado 30 días, con una restauración probada. El administrador revisa cada semana que el respaldo se haya hecho bien.
 - Verificación en dos pasos en las cuentas principales.
-- Revisión mensual: respaldo, usuarios activos, permisos para compartir, alertas de la base de datos y sincronización.
+- Auditoría semanal del administrador: respaldo, usuarios activos, permisos para compartir, alertas de la base de datos y sincronización.
 
 ## 5. Fotos de productos
 - Se guardan en un almacenamiento **privado**: no tienen una dirección pública.

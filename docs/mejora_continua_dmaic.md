@@ -119,7 +119,7 @@ La mejora se planteó como una **etapa piloto**, adaptada a los recursos del tal
 | Ventas, gastos y flujo neto | Dashboard | Diaria | Dueño |
 | Repuestos bajo el mínimo | Inventario | Semanal | Administrador |
 | Reclamos por daños al mes | Registro del dueño | Mensual | Dueño |
-| Respaldo de la información | Respaldo automático nocturno | Revisión mensual | Administrador |
+| Respaldo y seguridad de la información | Respaldo automático nocturno y auditoría | Semanal | Administrador |
 
 **Reglas que sostienen la mejora:**
 - No se puede entregar un vehículo con repuestos sin confirmar.
