@@ -20,9 +20,9 @@ Se comprobó entrando como Trabajador e intentando leer las tablas restringidas 
 ## 4. Otras medidas
 - Los archivos en la nube (hojas, fotos y PDF) no se comparten con enlaces públicos: solo acceden las cuentas autorizadas.
 - La página web tiene configuradas protecciones de seguridad en el servidor donde está publicada.
-- Respaldo automático todas las noches, guardado 30 días, con una restauración probada. El administrador revisa cada semana que el respaldo se haya hecho bien.
+- Respaldo automático todas las noches, guardado 30 días, con una restauración probada.
 - Verificación en dos pasos en las cuentas principales.
-- Auditoría semanal del administrador: respaldo, usuarios activos, permisos para compartir, alertas de la base de datos y sincronización.
+- **Auditoría semanal del administrador:** revisa que el respaldo se haya hecho bien, los usuarios activos, los permisos para compartir, las alertas de la base de datos y la sincronización.
 
 ## 5. Fotos de productos
 - Se guardan en un almacenamiento **privado**: no tienen una dirección pública.
