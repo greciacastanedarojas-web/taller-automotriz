@@ -77,7 +77,7 @@ Efecto: *registros lentos, perdidos y sin pruebas del estado del vehículo.*
 | B. Sin proceso de ingreso con registro fotográfico | Registro fotográfico como respaldo ante reclamos | aprox. 10 reclamos al mes |
 | C. Sin sistema central con indicadores | Vista del dueño en un solo lugar | Cierre del día de 1 hora o más |
 
-*Los resultados después de la mejora se miden en el paso 5 (Controlar).*
+
 
 ---
 
