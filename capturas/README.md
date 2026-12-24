@@ -17,6 +17,7 @@ Pantallas de la aplicación web y de AppSheet, y correos que recibe el cliente. 
 | 11 | [Detalle de un producto con foto](11_inventario_foto_producto.png) | Foto del producto, stock físico, reservado y disponible, costo promedio y movimientos |
 | 12 | [CRM](12_crm.png) | Seguimiento comercial de clientes: seguimientos pendientes y vencidos, oportunidades, actividades y campañas |
 | 13 | [Informe de ingreso en PDF](13_informe_ingreso_demo.png) | Ejemplo del PDF que recibe el cliente: datos, inspección visual y registro fotográfico (fotos ilustrativas) |
+| 14 | [Registro de ingresos](14_registro_ingresos.png) | Detalle de un ingreso: foto sincronizada desde AppSheet, observaciones y su informe en PDF para ver o descargar (foto ilustrativa) |
 
 ## Dashboard
 ![Dashboard](01_dashboard.png)
@@ -60,3 +61,7 @@ Se envían solos al guardar el formulario en AppSheet, en menos de 3 minutos.
 ## Informe de ingreso en PDF
 
 ![Informe de ingreso en PDF](13_informe_ingreso_demo.png)
+
+## Registro de ingresos
+
+![Registro de ingresos](14_registro_ingresos.png)

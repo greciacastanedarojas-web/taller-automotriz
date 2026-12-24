@@ -122,8 +122,8 @@ Además, darle al dueño una vista en un solo lugar del estado de los trabajos, 
 | ![Dashboard](capturas/01_dashboard.png) | ![Recepción de vehículos](capturas/02_recepcion_vehiculos.png) |
 | **Cotizaciones** | **Inventario** |
 | ![Cotizaciones](capturas/04_cotizaciones.png) | ![Inventario](capturas/06_inventario.png) |
-| **CRM** | |
-| ![CRM](capturas/12_crm.png) | |
+| **CRM** | **Registro de ingresos con foto e informe PDF** |
+| ![CRM](capturas/12_crm.png) | ![Registro de ingresos](capturas/14_registro_ingresos.png) |
 
 ### Registro en el celular (AppSheet)
 Los trabajadores usan dos aplicaciones hechas en AppSheet: **Cotización** e **Ingreso de vehículos**. En la ficha de cada cliente se ven sus vehículos y sus ingresos, con la foto y la descripción del daño.
