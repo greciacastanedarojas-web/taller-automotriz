@@ -209,7 +209,7 @@ taller-automotriz/
 
 ## Seguridad y privacidad
 - No se publican datos de clientes, trabajadores ni montos reales del negocio.
-- No se publican claves, direcciones de la base de datos ni IDs de Google Drive o Sheets.
+- No se publican credenciales de acceso ni referencias a recursos internos (base de datos y archivos en la nube).
 - En las capturas, los datos de clientes se reemplazaron por datos de prueba.
 - La aplicación real no se enlaza: tiene datos reales protegidos por inicio de sesión.
 - El proyecto se publica con autorización del dueño del taller.

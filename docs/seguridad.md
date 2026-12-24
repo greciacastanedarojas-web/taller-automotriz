@@ -32,5 +32,5 @@ Se comprobó entrando como Trabajador e intentando leer las tablas restringidas 
 
 ## 6. Privacidad en este repositorio
 - Todos los datos de ejemplo son ficticios.
-- No se publican claves, direcciones de la base de datos ni IDs de archivos.
+- No se publican credenciales de acceso ni referencias a recursos internos (base de datos y archivos en la nube).
 - En las capturas, los datos de clientes se reemplazaron por datos de prueba y el correo del taller por "Administrador".

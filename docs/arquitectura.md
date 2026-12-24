@@ -46,12 +46,12 @@ El código está en la carpeta [src](../src/).
 ## 6. Configuración esperada
 - **Propiedades del script:** `SUPABASE_URL` y `SUPABASE_KEY`. No se escriben en el código.
 - **Hojas de AppSheet:** `cotizacion`, `detalle`, `CLIENTES`, `VEHICULOS` e `INGRESOS`, con los encabezados que espera el código (por ejemplo, `NUMERO_COTIZACION`, `ENVIAR`, `NUMERO_INGRESO`, `URL_PDF`).
-- **Plantillas y carpetas:** el ID de la plantilla del PDF, la carpeta de Drive y el correo se reemplazan por marcadores (`REEMPLAZAR_CON_...`).
+- **Plantillas y archivos:** las referencias a la plantilla del PDF, a las carpetas de almacenamiento y al correo del taller se reemplazan por marcadores (`REEMPLAZAR_CON_...`).
 - **Zona horaria:** America/Lima.
 
 ## 7. Seguridad y privacidad
-- No publicar datos reales de clientes, placas, fotos ni montos.
-- No publicar claves, la dirección de la base de datos ni IDs de Drive.
+- No se publican datos reales del negocio: clientes, vehículos, fotos ni montos.
+- Las credenciales de acceso y las referencias a recursos internos (base de datos y archivos en la nube) se mantienen fuera del código y del repositorio.
 - La aplicación web usa solo la clave pública; los permisos se aplican en la base de datos.
 
 Más detalle en [seguridad](seguridad.md).
