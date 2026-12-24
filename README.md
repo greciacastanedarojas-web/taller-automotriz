@@ -119,7 +119,7 @@ Además, darle al dueño una vista en un solo lugar del estado de los trabajos, 
 
 | Dashboard | Recepción de vehículos |
 |---|---|
-| ![Dashboard](capturas/01_dashboard.png) | ![Recepción de vehículos](capturas/02_recepcion_vehiculos.png) |
+| ![Dashboard](capturas/01_dashboard.png) | ![Recepción de vehículos](capturas/14_registro_ingresos.png) |
 | **Cotizaciones** | **Inventario** |
 | ![Cotizaciones](capturas/04_cotizaciones.png) | ![Inventario](capturas/06_inventario.png) |
 | **CRM** | |
@@ -143,9 +143,7 @@ Al guardar el formulario en AppSheet, el sistema genera el PDF y lo envía por c
 
 > **Modelo de ejemplo con datos ficticios.** Así se ve una recepción en el sistema, pero el cliente, el vehículo y las fotos no son reales: las fotos son ilustraciones que reemplazan a las tomadas en el taller.
 
-**1. La recepción en la aplicación web:** la foto tomada en AppSheet llega sincronizada y el informe PDF queda listo para ver o descargar.
-
-![Registro de ingresos](capturas/14_registro_ingresos.png)
+**1. La recepción en la aplicación web:** la foto tomada en AppSheet llega sincronizada y el informe PDF queda listo para ver o descargar (ver la captura de *Recepción de vehículos* en la galería de arriba).
 
 **2. La inspección visual del informe:** el estado de cada parte del vehículo al llegar. En este ejemplo, el parabrisas ya tenía una rajadura.
 
