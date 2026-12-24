@@ -166,7 +166,7 @@ Un negocio pequeño puede tener un sistema a su medida partiendo de lo que ya us
 - La seguridad va en la base de datos: esconder un botón no protege nada.
 - Sincronizar por ID evita registros duplicados y perdidos.
 
-**Cómo puede escalar:** la base de datos ya está preparada con 35 tablas, relaciones y permisos por rol. En una siguiente etapa se puede reemplazar la captura en AppSheet por formularios propios de la aplicación, sumar más usuarios o sedes y conectar herramientas de análisis, sin rehacer el sistema.
+**Cómo puede escalar:** la base de datos ya está preparada con 35 tablas, relaciones y permisos por rol. Cuando el taller crezca o abra más sedes, se puede pasar el registro de AppSheet a una **aplicación móvil propia**, con todo en un solo sistema. También se puede **enviar el PDF directamente al cliente por WhatsApp**, sumar más usuarios y conectar herramientas de análisis, sin rehacer el sistema.
 
 **Con más tiempo mejoraría:** pruebas automáticas del flujo completo, recuperación de contraseña, comprobantes electrónicos e indicadores del taller (tiempo por orden, ticket promedio, clientes que vuelven).
 
