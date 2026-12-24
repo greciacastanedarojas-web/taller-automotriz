@@ -16,6 +16,7 @@ Pantallas de la aplicación web y de AppSheet, y correos que recibe el cliente. 
 | 10 | [Ficha del cliente en AppSheet](10_appsheet_ficha_cliente.png) | Datos del cliente, sus vehículos y sus ingresos con foto y descripción del daño |
 | 11 | [Detalle de un producto con foto](11_inventario_foto_producto.png) | Foto del producto, stock físico, reservado y disponible, costo promedio y movimientos |
 | 12 | [CRM](12_crm.png) | Seguimiento comercial de clientes: seguimientos pendientes y vencidos, oportunidades, actividades y campañas |
+| 13 | [Informe de ingreso en PDF](13_informe_ingreso_demo.png) | Ejemplo del PDF que recibe el cliente: datos, inspección visual y registro fotográfico (fotos ilustrativas) |
 
 ## Dashboard
 ![Dashboard](01_dashboard.png)
@@ -55,3 +56,7 @@ Se envían solos al guardar el formulario en AppSheet, en menos de 3 minutos.
 ## CRM
 
 ![CRM](12_crm.png)
+
+## Informe de ingreso en PDF
+
+![Informe de ingreso en PDF](13_informe_ingreso_demo.png)

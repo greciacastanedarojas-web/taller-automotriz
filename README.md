@@ -139,6 +139,12 @@ Al guardar el formulario en AppSheet, el sistema genera el PDF y lo envía por c
 |---|---|
 | ![Correo con la cotización](capturas/07_correo_cotizacion.png) | ![Correo con el informe de ingreso](capturas/08_correo_informe_ingreso.png) |
 
+**El informe de ingreso en PDF** que se adjunta al correo, con la inspección visual y el registro fotográfico ([ver PDF de ejemplo](ejemplos/informe_ingreso_demo.pdf)):
+
+![Informe de ingreso en PDF](capturas/13_informe_ingreso_demo.png)
+
+*Ejemplo con datos ficticios; las fotos son ilustraciones.*
+
 Más pantallas (vehículos, órdenes de trabajo y detalle de un producto con foto) en la carpeta [capturas](capturas/). Los nombres de clientes se reemplazaron por "Cliente demo".
 
 ## 6. CONCLUSIONES
@@ -173,7 +179,8 @@ taller-automotriz/
 │   ├── vehiculos.csv
 │   ├── ordenes_trabajo.csv
 │   ├── repuestos_utilizados_ot.csv
-│   └── movimientos_inventario.csv
+│   ├── movimientos_inventario.csv
+│   └── informe_ingreso_demo.pdf
 ├── src/
 │   ├── README.md        (fragmentos de código sin claves ni datos reales)
 │   ├── 01_sincronizacion_cotizaciones.gs  (AppSheet → base de datos + PDF + correo)
