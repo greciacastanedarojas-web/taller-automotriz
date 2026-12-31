@@ -211,6 +211,7 @@ taller-automotriz/
 - No se publican datos de clientes, trabajadores ni montos reales del negocio.
 - No se publican credenciales de acceso ni referencias a recursos internos (base de datos y archivos en la nube).
 - En las capturas, los datos de clientes se reemplazaron por datos de prueba.
+- Control de cambios: revisión de modificaciones antes de desplegar nuevas versiones.
 - La aplicación real no se enlaza: tiene datos reales protegidos por inicio de sesión.
 - El proyecto se publica con autorización del dueño del taller.
 
