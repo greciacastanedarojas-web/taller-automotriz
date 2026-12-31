@@ -63,7 +63,7 @@ El diseño inicial se mantuvo como base, pero el uso real mostró qué faltaba. 
 | Sin control de acceso | 8 tablas de **roles y permisos** por módulo y acción, con auditoría | El trabajador no debe ver las finanzas, y cada cambio de permisos queda registrado |
 
 ## 6. Lo que aprendí del proceso
-- **Entrevistar primero ahorró trabajo:** los bocetos sacaron a la luz dudas que habrían costado caro en el código.
+- **Entrevistar primero ahorró trabajo:** los bocetos sacaron a la luz dudas a tiempo y se evitó el retrabajo de corregir el sistema ya construido.
 - **El primer diseño no es el final:** el uso real mostró lo que faltaba, como las reservas de repuestos y el detalle de la OT.
 - **Dibujar los datos antes de crear las tablas** hizo que las relaciones quedaran claras desde el inicio.
 - **Con el diseño claro, la IA rinde más:** como ya tenía definidos el flujo del taller, los módulos, las tablas con sus atributos y relaciones, los estados de cada proceso, la seguridad y los indicadores de cada widget, pude usar Claude, la IA de Anthropic, para escribir el código y los scripts de sincronización y para mejorar las relaciones entre las tablas, guiándola con precisión y revisando cada resultado.
