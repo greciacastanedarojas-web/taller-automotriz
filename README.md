@@ -215,7 +215,7 @@ taller-automotriz/
 - El proyecto se publica con autorización del dueño del taller.
 
 ## Autora
-**Grecia Castañeda** · Yellow Belt certificada. Proyecto de portafolio sobre mejora continua, automatización de procesos, desarrollo de software y gestión de datos para negocios reales.
+**Grecia Castañeda** · Yellow Belt certificada. Proyecto de mejora de procesos aplicado a un negocio real: desde entender el problema hasta implementar una solución digital y medir sus resultados.
 
 ---
 *Proyecto real publicado con autorización del dueño. Los datos de ejemplo son ficticios.*
