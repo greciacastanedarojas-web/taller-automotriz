@@ -1,6 +1,6 @@
 # UCI Automotriz · SaaS de gestión para un taller automotriz
 
-**Mejora continua (DMAIC) · Automatización de procesos · Base de datos · Desarrollo web**
+**Mejora continua (DMAIC) · Digitalización de procesos · Automatización · Gestión de datos**
 
 [![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)](https://supabase.com/)
 [![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
