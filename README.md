@@ -13,7 +13,7 @@
 
 **Nombre del proyecto:** UCI Automotriz: SaaS de gestión operativa, inventario, CRM y finanzas
 
-**Especialidad:** Mejora continua · Automatización de procesos · Desarrollo de software · Análisis de datos
+**Enfoque:** Optimización de procesos y automatización de tareas operativas con AppSheet, Google Apps Script, base de datos y aplicación web.
 
 **Tecnologías utilizadas:**
 - AppSheet y Google Sheets (captura de datos en el taller)
@@ -215,7 +215,7 @@ taller-automotriz/
 - El proyecto se publica con autorización del dueño del taller.
 
 ## Autora
-**Grecia Castañeda** · Yellow Belt certificada. Proyecto de mejora de procesos aplicado a un negocio real: desde entender el problema hasta implementar una solución digital y medir sus resultados.
+**Grecia Castañeda** · Proyecto de portafolio sobre mejora continua, digitalización y automatización de tareas diarias en una microempresa.
 
 ---
 *Proyecto real publicado con autorización del dueño. Los datos de ejemplo son ficticios.*
