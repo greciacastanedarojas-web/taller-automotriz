@@ -13,7 +13,7 @@
 
 **Nombre del proyecto:** UCI Automotriz: SaaS de gestión operativa, inventario, CRM y finanzas
 
-**Enfoque:** Optimización de procesos y automatización de tareas operativas con AppSheet, Google Apps Script, base de datos y aplicación web.
+**Enfoque:** Mejora continua, diseño, optimización y automatización de procesos mediante aplicaciones web, AppSheet, Google Apps Script y Supabase, con desarrollo asistido por inteligencia artificial.
 
 **Tecnologías utilizadas:**
 - AppSheet y Google Sheets (captura de datos en el taller)
